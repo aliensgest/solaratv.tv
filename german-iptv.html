@@ -32,10 +32,12 @@
     },
     "areaServed": ["DE", "AT", "CH", "US", "GB", "AU", "CA", "FR", "ES", "IT", "NL", "AE", "SA"],
     "offers": {
-      "@type": "Offer",
-      "description": "Germany IPTV Streaming Service",
+      "@type": "AggregateOffer",
+      "description": "Germany IPTV Streaming Service Plans (1, 3, 6 and 12 Months)",
       "priceCurrency": "EUR",
-      "price": "0",
+      "lowPrice": "16",
+      "highPrice": "78",
+      "offerCount": "4",
       "priceValidUntil": "2027-12-31",
       "availability": "https://schema.org/InStock"
     }
@@ -90,17 +92,17 @@
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>Bester IPTV Anbieter Deutschland 2027 | Premium IPTV Abo & Testzugang – SolaraTV</title>
+  <title>Bester IPTV Anbieter Deutschland 2027 | Premium IPTV Abo &amp; Testzugang – SolaraTV</title>
   <meta name="description" content="Bester IPTV Anbieter Deutschland 2027. Premium IPTV Abo mit 25.000+ Sendern in HD. Entdecken Sie unsere Streaming-Lösung. Kostenlose Testversion.">
-  <meta name="keywords" content="bester iptv anbieter deutschland, iptv deutschland, iptv abo deutschland, iptv kaufen, iptv fire tv stick deutschland, iptv anti-freeze, kostenlose iptv testzugang">
+  <meta name="keywords" content="bester iptv anbieter deutschland, iptv deutschland, iptv abo deutschland, iptv kaufen, iptv fire tv stick deutschland, iptv anti-freeze, kostenlose iptv testzugang, solaratv deutschland">
   <link rel="canonical" href="https://www.solaratv.tv/german-iptv">
-  <meta property="og:title" content="Bester IPTV Anbieter Deutschland | Premium IPTV Abo 2027 | HD & Anti-Freeze">
-  <meta property="og:description" content="25.000+ Sender. Kostenlose Testversion auf Firestick & Smart TV.">
+  <meta property="og:title" content="Bester IPTV Anbieter Deutschland 2027 | Premium IPTV Abo &amp; Testzugang – SolaraTV">
+  <meta property="og:description" content="25.000+ Sender. Kostenlose Testversion auf Firestick &amp; Smart TV.">
   <meta property="og:image" content="https://l.top4top.io/p_388200khc0.png">
   <meta property="og:url" content="https://www.solaratv.tv/german-iptv">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Bester IPTV Anbieter Deutschland | SolaraTV">
+  <meta name="twitter:title" content="Bester IPTV Anbieter Deutschland 2027 | SolaraTV">
   <meta name="twitter:description" content="25.000+ Sender. Kostenlose Testversion.">
   <meta name="twitter:image" content="https://l.top4top.io/p_388200khc0.png">
   
@@ -108,7 +110,6 @@
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"></noscript>
   
   <style>
-    /* CSS bleibt komplett unverändert */
     :root { --bg: #0A0A0A; --accent-gold: #FFD700; --card-bg: #111111; --germany-black: #000000; --germany-red: #DD0000; --germany-gold: #FFCE00; }
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: var(--bg); color: #FFFFFF; line-height: 1.5; overflow-x: hidden; width: 100%; }
@@ -164,6 +165,8 @@
     .pricing-card { text-align: center; position: relative; }
     .popular-badge { position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: linear-gradient(135deg, var(--accent-gold), #B8860B); color: #0A0A0A; padding: 3px 12px; border-radius: 30px; font-size: 0.65rem; font-weight: bold; white-space: nowrap; }
     .plan-name { font-size: 1.3rem; font-weight: 700; }
+    .plan-price { font-size: 1.8rem; font-weight: 800; color: var(--accent-gold); margin: 10px 0 6px; }
+    .plan-price span { font-size: 0.8rem; color: #aaa; font-weight: 500; }
     .plan-btn { background: linear-gradient(135deg, var(--accent-gold), #B8860B); color: #0A0A0A; border: none; padding: 10px 18px; border-radius: 30px; font-weight: bold; cursor: pointer; width: 100%; transition: all 0.3s; margin-top: 10px; font-size: 0.8rem; }
     
     .feature-card { text-align: center; }
@@ -171,13 +174,18 @@
     .feature-card h4 { font-size: 1rem; margin-bottom: 8px; color: var(--accent-gold); }
     .feature-card p { color: #aaa; font-size: 0.75rem; }
     
-    .seo-content { background: linear-gradient(135deg, #0A0A0A, #0D0D0D); padding: 40px; border-radius: 20px; margin-top: 50px; }
+    .seo-content { background: linear-gradient(135deg, #0A0A0A, #0D0D0D); padding: 40px; border-radius: 20px; margin-top: 50px; border: 1px solid rgba(255,215,0,0.12); }
     .seo-content h2 { color: var(--accent-gold); margin: 25px 0 15px; font-size: 1.5rem; }
     .seo-content h3 { color: var(--accent-gold); margin: 20px 0 12px; font-size: 1.2rem; }
     .seo-content p { color: #ccc; line-height: 1.7; margin-bottom: 15px; font-size: 0.9rem; }
     .seo-content ul { margin-left: 25px; margin-bottom: 15px; }
     .seo-content li { color: #aaa; margin: 6px 0; line-height: 1.6; }
     .seo-content strong { color: var(--accent-gold); }
+    .seo-content a { color: var(--accent-gold); text-decoration: none; }
+    .seo-content a:hover { text-decoration: underline; }
+
+    .guides-links-box { background: #111; padding: 20px; border-radius: 14px; border: 1px solid rgba(255,215,0,0.22); margin-top: 20px; }
+    .guides-links-list { display: flex; flex-wrap: wrap; gap: 12px 20px; list-style: none; margin-left: 0 !important; margin-bottom: 0 !important; }
     
     .faq-grid { display: grid; gap: 15px; margin-top: 20px; }
     .faq-item { background: #111; padding: 20px; border-radius: 12px; border: 1px solid rgba(255,215,0,0.2); }
@@ -210,22 +218,24 @@
 
 <header>
   <div class="container nav">
-    <a href="index" class="logo">SolaraTV</a>
+    <a href="/" class="logo">SolaraTV</a>
     <div class="nav-links">
-      <a href="index">Home</a>
-      <a href="movies">Movies</a>
-      <a href="channels">Channels</a>
-      <a href="pricing">Pricing</a>
-      <a href="reseller">Reseller</a>
-      <a href="faq">FAQ</a>
-      <a href="contact">Contact</a>
-      <a href="about">About</a>
-      <a href="terms">Terms</a>
-      <a href="privacy">Privacy</a>
+      <a href="/">Home</a>
+      <a href="/movies">Movies</a>
+      <a href="/channels">Channels</a>
+      <a href="/pricing">Pricing</a>
+      <a href="/reseller">Reseller</a>
+      <a href="/blog">Blog</a>
+      <a href="/faq">FAQ</a>
+      <a href="/contact-support">Contact</a>
+      <a href="/about">About</a>
+      <a href="/devices">Devices</a>
+      <a href="/terms">Terms</a>
+      <a href="/privacy">Privacy</a>
     </div>
     <div class="cta-buttons">
-      <button class="btn-primary" onclick="window.open('https://wa.me/212600160196?text=I%20want%20a%20free%20trial%20for%20German%20IPTV%20(german-iptv)','_blank')">Free Trial</button>
-      <button class="btn-whatsapp" onclick="window.open('https://wa.me/212600160196?text=I%20want%20to%20subscribe%20to%20German%20IPTV%20(german-iptv)','_blank')">WhatsApp</button>
+      <button class="btn-primary" onclick="window.open('https://wa.me/212600160196?text=I%20want%20a%20free%20trial%20for%20German%20IPTV%20(german-iptv)','_blank','noopener,noreferrer')">Free Trial</button>
+      <button class="btn-whatsapp" onclick="window.open('https://wa.me/212600160196?text=I%20want%20to%20subscribe%20to%20German%20IPTV%20(german-iptv)','_blank','noopener,noreferrer')">WhatsApp</button>
     </div>
   </div>
 </header>
@@ -233,7 +243,7 @@
 <section class="hero">
   <div class="container hero-content">
     <div class="trustscore-badge"><i class="fas fa-crown"></i> #1 Rated Bester IPTV Anbieter Deutschland 2027</div>
-    <h1>#1 Rated Germany IPTV | <span>Bester IPTV Anbieter Deutschland</span> | Premium IPTV Abo in HD</h1>
+    <h1>#1 Rated Germany IPTV | <span>Bester IPTV Anbieter Deutschland</span> | Premium IPTV Abo in HD – SolaraTV</h1>
     
     <div class="hero-banner-image">
       <img src="https://i.ibb.co/xqp0Yp84/file-00000000a04881f4b33699b0433ea58f.png" alt="SolaraTV - Bester IPTV Anbieter Deutschland 2027 Premium Abo" draggable="false" loading="eager">
@@ -243,11 +253,11 @@
     
     <div class="stats-row">
       <div class="stat-item"><div class="stat-number">25.000+</div><div class="stat-label">Live-Sender</div></div>
-      <div class="stat-item"><div class="stat-number">60.000+</div><div class="stat-label">Filme & Serien</div></div>
-      <div class="stat-item"><div class="stat-number">HD & 4K</div><div class="stat-label">Qualität</div></div>
+      <div class="stat-item"><div class="stat-number">60.000+</div><div class="stat-label">Filme &amp; Serien</div></div>
+      <div class="stat-item"><div class="stat-number">HD &amp; 4K</div><div class="stat-label">Qualität</div></div>
       <div class="stat-item"><div class="stat-number">24/7</div><div class="stat-label">Support</div></div>
     </div>
-    <button class="hero-btn" onclick="window.open('https://wa.me/212600160196?text=I%20want%20a%20free%20trial%20for%20German%20IPTV%20(german-iptv)','_blank')">🚀 Kostenlosen IPTV Testzugang Starten</button>
+    <button class="hero-btn" onclick="window.open('https://wa.me/212600160196?text=I%20want%20a%20free%20trial%20for%20German%20IPTV%20(german-iptv)','_blank','noopener,noreferrer')">🚀 Kostenlosen IPTV Testzugang Starten</button>
   </div>
 </section>
 
@@ -257,33 +267,33 @@
     <h2 class="section-title">🇩🇪 Deutsche Sender – Komplettes Deutschland TV Paket</h2>
     <div class="channels-grid">
       <div class="channel-category">
-        <div class="category-header"><i class="fas fa-tv"></i><h3>📺 Deutsche TV Sender & Unterhaltung</h3></div>
+        <div class="category-header"><i class="fas fa-tv"></i><h3>📺 Deutsche TV Sender &amp; Unterhaltung</h3></div>
         <ul class="channel-list">
           <li><i class="fas fa-check-circle"></i><span>Öffentlich-Rechtliche Sender</span><span class="quality-tag">HD</span></li>
           <li><i class="fas fa-check-circle"></i><span>Große Privatsender</span><span class="quality-tag">HD</span></li>
           <li><i class="fas fa-check-circle"></i><span>Regionale Dritte Programme</span><span class="quality-tag">HD</span></li>
-          <li><i class="fas fa-check-circle"></i><span>Dokumentationen & Kultur</span><span class="quality-tag">HD</span></li>
-          <li><i class="fas fa-check-circle"></i><span>Deutsche Serien & Shows</span><span class="quality-tag">HD</span></li>
+          <li><i class="fas fa-check-circle"></i><span>Dokumentationen &amp; Kultur</span><span class="quality-tag">HD</span></li>
+          <li><i class="fas fa-check-circle"></i><span>Deutsche Serien &amp; Shows</span><span class="quality-tag">HD</span></li>
         </ul>
       </div>
       
       <div class="channel-category">
-        <div class="category-header"><i class="fas fa-newspaper"></i><h3>📰 Nachrichten & Information</h3></div>
+        <div class="category-header"><i class="fas fa-newspaper"></i><h3>📰 Nachrichten &amp; Information</h3></div>
         <ul class="channel-list">
           <li><i class="fas fa-check-circle"></i><span>Deutsche Nachrichtensender</span><span class="quality-tag">HD</span></li>
-          <li><i class="fas fa-check-circle"></i><span>Wirtschaft & Finanzen</span><span class="quality-tag">HD</span></li>
+          <li><i class="fas fa-check-circle"></i><span>Wirtschaft &amp; Finanzen</span><span class="quality-tag">HD</span></li>
           <li><i class="fas fa-check-circle"></i><span>Internationale News (Deutsch)</span><span class="quality-tag">HD</span></li>
-          <li><i class="fas fa-check-circle"></i><span>Wetter & Regionales</span><span class="quality-tag">HD</span></li>
+          <li><i class="fas fa-check-circle"></i><span>Wetter &amp; Regionales</span><span class="quality-tag">HD</span></li>
         </ul>
       </div>
 
       <div class="channel-category">
-        <div class="category-header"><i class="fas fa-film"></i><h3>🎬 Filme, Serien & VOD</h3></div>
+        <div class="category-header"><i class="fas fa-film"></i><h3>🎬 Filme, Serien &amp; VOD</h3></div>
         <ul class="channel-list">
           <li><i class="fas fa-check-circle"></i><span>Deutsche Synchronisation</span><span class="quality-tag">HD</span></li>
-          <li><i class="fas fa-check-circle"></i><span>Blockbuster & Klassiker</span><span class="quality-tag">HD</span></li>
+          <li><i class="fas fa-check-circle"></i><span>Blockbuster &amp; Klassiker</span><span class="quality-tag">HD</span></li>
           <li><i class="fas fa-check-circle"></i><span>Dokumentationen</span><span class="quality-tag">HD</span></li>
-          <li><i class="fas fa-check-circle"></i><span>Kinder & Familie</span><span class="quality-tag">HD</span></li>
+          <li><i class="fas fa-check-circle"></i><span>Kinder &amp; Familie</span><span class="quality-tag">HD</span></li>
         </ul>
       </div>
     </div>
@@ -293,48 +303,52 @@
 <!-- Pricing Section -->
 <section style="background: var(--card-bg); padding: 60px 0;">
   <div class="container">
-    <h2 class="section-title">💰 IPTV Kaufen – Flexible Abo-Optionen & Bestes Preis-Leistungs-Verhältnis</h2>
+    <h2 class="section-title">💰 IPTV Kaufen – Flexible Abo-Optionen &amp; Bestes Preis-Leistungs-Verhältnis</h2>
     <div class="pricing-grid">
       <div class="pricing-card">
         <div class="plan-name">Monatlich</div>
+        <div class="plan-price">€16 <span>/ 1 Monat</span></div>
         <ul class="plan-features">
           <li><i class="fas fa-check"></i> 25.000+ Live Sender</li>
           <li><i class="fas fa-check"></i> 60.000+ VOD</li>
-          <li><i class="fas fa-check"></i> HD Qualität</li>
+          <li><i class="fas fa-check"></i> HD &amp; 4K Qualität</li>
           <li><i class="fas fa-check"></i> 24/7 Support</li>
         </ul>
-        <button class="plan-btn" onclick="window.open('https://wa.me/212600160196?text=I%20want%20the%20German%20IPTV%20monthly%20plan','_blank')">Jetzt Wählen</button>
+        <button class="plan-btn" onclick="window.open('https://wa.me/212600160196?text=I%20want%20the%20German%20IPTV%201%20month%20plan%20(%E2%82%AC16)','_blank','noopener,noreferrer')">Jetzt Wählen (€16)</button>
       </div>
       <div class="pricing-card">
         <div class="plan-name">Vierteljährlich</div>
+        <div class="plan-price">€33 <span>/ 3 Monate</span></div>
         <ul class="plan-features">
           <li><i class="fas fa-check"></i> 25.000+ Live Sender</li>
           <li><i class="fas fa-check"></i> 60.000+ VOD</li>
-          <li><i class="fas fa-check"></i> HD Qualität</li>
+          <li><i class="fas fa-check"></i> HD &amp; 4K Qualität</li>
           <li><i class="fas fa-check"></i> Priority Support</li>
         </ul>
-        <button class="plan-btn" onclick="window.open('https://wa.me/212600160196?text=I%20want%20the%20German%20IPTV%203%20month%20plan','_blank')">Jetzt Wählen</button>
+        <button class="plan-btn" onclick="window.open('https://wa.me/212600160196?text=I%20want%20the%20German%20IPTV%203%20month%20plan%20(%E2%82%AC33)','_blank','noopener,noreferrer')">Jetzt Wählen (€33)</button>
       </div>
       <div class="pricing-card popular">
         <div class="popular-badge">⭐ MEIST GEKAUFT</div>
         <div class="plan-name">Halbjährlich</div>
+        <div class="plan-price">€50 <span>/ 6 Monate</span></div>
         <ul class="plan-features">
           <li><i class="fas fa-check"></i> 25.000+ Live Sender</li>
           <li><i class="fas fa-check"></i> 60.000+ VOD</li>
-          <li><i class="fas fa-check"></i> HD Qualität</li>
+          <li><i class="fas fa-check"></i> HD &amp; 4K Qualität</li>
           <li><i class="fas fa-check"></i> VIP Support</li>
         </ul>
-        <button class="plan-btn" onclick="window.open('https://wa.me/212600160196?text=I%20want%20the%20German%20IPTV%206%20month%20plan','_blank')">Jetzt Wählen</button>
+        <button class="plan-btn" onclick="window.open('https://wa.me/212600160196?text=I%20want%20the%20German%20IPTV%206%20month%20plan%20(%E2%82%AC50)','_blank','noopener,noreferrer')">Jetzt Wählen (€50)</button>
       </div>
       <div class="pricing-card">
         <div class="plan-name">Jährlich</div>
+        <div class="plan-price">€78 <span>/ 12 Monate</span></div>
         <ul class="plan-features">
           <li><i class="fas fa-check"></i> 25.000+ Live Sender</li>
           <li><i class="fas fa-check"></i> 60.000+ VOD</li>
-          <li><i class="fas fa-check"></i> HD Qualität</li>
+          <li><i class="fas fa-check"></i> HD &amp; 4K Qualität</li>
           <li><i class="fas fa-check"></i> Platinum Support</li>
         </ul>
-        <button class="plan-btn" onclick="window.open('https://wa.me/212600160196?text=I%20want%20the%20German%20IPTV%2012%20month%20plan','_blank')">Jetzt Wählen</button>
+        <button class="plan-btn" onclick="window.open('https://wa.me/212600160196?text=I%20want%20the%20German%20IPTV%2012%20month%20plan%20(%E2%82%AC78)','_blank','noopener,noreferrer')">Jetzt Wählen (€78)</button>
       </div>
     </div>
   </div>
@@ -377,33 +391,33 @@
   <div class="container">
     <div class="seo-content">
       <h2>🇩🇪 Bester IPTV Anbieter Deutschland 2027 – Das Ultimative Deutsche TV Erlebnis</h2>
-      <p>Suchen Sie nach dem <strong>besten IPTV Anbieter in Deutschland</strong>? SolaraTV liefert ein <strong>Premium IPTV Abo für deutsche Zuschauer</strong> mit über <strong>25.000 Live-Sendern</strong> inklusive aller deutschen Sender und internationaler Inhalte. Egal ob Sie in Berlin, München, Hamburg, Köln, Frankfurt oder <strong>deutscher Expat im Ausland</strong> sind – unser Service bringt deutsches Fernsehen direkt auf Ihren Bildschirm in <strong>HD Qualität</strong>.</p>
+      <p>Suchen Sie nach dem <strong>besten IPTV Anbieter in Deutschland</strong>? SolaraTV liefert ein <strong>Premium IPTV Abo für deutsche Zuschauer</strong> mit über <strong>25.000 Live-Sendern</strong> inklusive aller deutschen Sender und internationaler Inhalte (ab <strong>€16/Monat</strong>, <strong>€33 für 3 Monate</strong>, <strong>€50 für 6 Monate</strong> oder <strong>€78 für 12 Monate</strong>). Egal ob Sie in Berlin, München, Hamburg, Köln, Frankfurt oder <strong>deutscher Expat im Ausland</strong> sind – unser Service bringt deutsches Fernsehen direkt auf Ihren Bildschirm in <strong>HD &amp; 4K Qualität</strong>.</p>
       
       <h3>🇩🇪 Komplette Deutsche TV Sender Abdeckung</h3>
       <p>Alle deutschen Free-TV und Pay-TV Sender in HD:</p>
       <ul>
-        <li><strong>Öffentlich-Rechtliche Sender</strong> – Alle großen Sender</li>
-        <li><strong>Alle Dritten Programme</strong> – WDR, NDR, SWR, BR, MDR, HR, RBB</li>
-        <li><strong>Große Privatsender</strong> – RTL, ProSieben, SAT.1, VOX, Kabel Eins</li>
-        <li><strong>Pay-TV & Streaming Inhalte</strong></li>
+        <li><strong>Öffentlich-Rechtliche Sender</strong> – Alle großen nationalen Sender</li>
+        <li><strong>Alle Dritten Programme</strong> – Alle regionalen Sender aus ganz Deutschland</li>
+        <li><strong>Große Privatsender</strong> – Beliebte Unterhaltungs-, Serien- und Spielfilmsender</li>
+        <li><strong>Pay-TV &amp; Streaming Inhalte</strong> – Vielfältige Live- und On-Demand-Angebote</li>
       </ul>
       
       <h3>📺 Deutsche Nachrichten – Immer Informiert</h3>
       <p>Bleiben Sie mit den neuesten Nachrichten aus Deutschland und der Welt auf dem Laufenden.</p>
       
-      <h3>🎬 Deutsche Filme & Serien – Riesige VOD Bibliothek</h3>
-      <p>SolaraTV beinhaltet <strong>60.000+ Filme und Serien auf Abruf</strong> mit deutscher Synchronisation und Untertiteln. Die neuesten deutschen Filme, beliebte deutsche Serien, internationale Blockbuster, und alle Inhalte von Netflix, Amazon, Disney+ – all das in <strong>HD Qualität</strong>.</p>
+      <h3>🎬 Deutsche Filme &amp; Serien – Riesige VOD Bibliothek</h3>
+      <p>SolaraTV beinhaltet <strong>60.000+ Filme und Serien auf Abruf</strong> mit deutscher Synchronisation und Untertiteln. Die neuesten deutschen Filme, beliebte deutsche Serien, internationale Blockbuster und topaktuelle Streaming-Highlights – all das in <strong>HD &amp; 4K Qualität</strong>.</p>
 
-      <h3>📱 IPTV auf Amazon Fire TV Stick, Smart TV & Smartphone</h3>
-      <p>Wenn Sie <strong>IPTV für Fire TV Stick</strong>, Smart TV (Samsung, LG), MAG Box, Apple TV, iOS oder Android suchen, bietet SolaraTV die einfachste Einrichtung und höchste Kompatibilität. Genießen Sie reibungsloses Streaming auf allen Ihren bevorzugten Geräten.</p>
+      <h3>📱 IPTV auf Amazon Fire TV Stick, Smart TV &amp; Smartphone</h3>
+      <p>Wenn Sie <strong>IPTV für Fire TV Stick</strong>, Smart TV (Samsung, LG, Android TV), MAG Box, Apple TV, iOS oder Android suchen, bietet SolaraTV die einfachste Einrichtung und höchste Kompatibilität. Folgen Sie unseren Anleitungen für <a href="/firestick-iptv-best">Firestick IPTV 2027</a>, <a href="/setup-iptv-smart-tv">Smart TV Setup 2027</a> und <a href="/iptv-smarters-pro-guide">IPTV Smarters Pro</a>.</p>
       
       <h3>🌍 Perfekt für Deutsche Expatriates Weltweit</h3>
       <p>Im Ausland leben und deutsches Fernsehen vermissen? SolaraTV ist ein <strong>vertrauenswürdiger IPTV Service für deutsche Expats</strong> in <strong>USA, Kanada, Australien, Europa, UAE, Schweiz, Österreich</strong> und weltweit. Unsere <strong>in Deutschland optimierten Server (Frankfurt, Berlin, München)</strong> garantieren null Pufferung und schnelle Kanalwechsel, egal wo Sie sind.</p>
       
       <h3>🇦🇹🇨🇭 Auch für Österreich und die Schweiz</h3>
-      <p>SolaraTV ist auch eine <strong>ausgezeichnete Wahl für Kunden in Österreich und der Schweiz</strong>. Enthalten sind <strong>ORF, ServusTV, SRF</strong> und viele weitere österreichische und schweizer Sender.</p>
+      <p>SolaraTV ist auch eine <strong>ausgezeichnete Wahl für Kunden in Österreich und der Schweiz</strong>. Enthalten sind alle wichtigen <strong>österreichischen und schweizer TV-Sender</strong> in bester HD-Qualität.</p>
       
-      <h3>💎 Premium Service – Exzellente Qualität & Anti-Freeze</h3>
+      <h3>💎 Premium Service – Exzellente Qualität &amp; Anti-Freeze</h3>
       <p>SolaraTV bietet <strong>Premium IPTV-Qualität</strong> mit <strong>Anti-Freeze Technologie</strong>, <strong>ultra-schnellen Servern</strong> und <strong>deutschsprachigem Support</strong>. Vergleichen Sie selbst – Sie erhalten mehr Sender, bessere Qualität und erstklassigen Service mit SolaraTV.</p>
       
       <h3>⭐ Warum deutsche Kunden SolaraTV wählen</h3>
@@ -416,6 +430,20 @@
       </ul>
       
       <p><strong>Bereit für den #1 rated Germany IPTV Service?</strong> Abonnieren Sie SolaraTV noch heute und genießen Sie <strong>25.000+ Live-Sender, 60.000+ VOD, und alle deutschen Sender in HD</strong> mit einer <strong>kostenlosen Testversion</strong>. <strong>Starten Sie jetzt Ihre kostenlose Testversion</strong> und sehen Sie selbst, warum tausende deutsche Kunden SolaraTV zur #1 Wahl für Deutschland IPTV in 2027 gemacht haben.</p>
+
+      <div class="guides-links-box">
+        <h3>Hilfreiche SolaraTV Anleitungen &amp; Seiten</h3>
+        <ul class="guides-links-list">
+          <li><a href="/setup-iptv-smart-tv">Smart TV IPTV Setup Guide 2027</a></li>
+          <li><a href="/firestick-iptv-best">Best IPTV for Firestick 2027</a></li>
+          <li><a href="/setup-iptv-firestick">Firestick Setup Walkthrough</a></li>
+          <li><a href="/iptv-smarters-pro-guide">IPTV Smarters Pro Guide</a></li>
+          <li><a href="/iptv-google-tv-guide">IPTV Google TV Guide</a></li>
+          <li><a href="/iptv-hardware-app-guide">Hardware &amp; App Guide</a></li>
+          <li><a href="/iptv-buffering-fix">Fix IPTV Buffering</a></li>
+          <li><a href="/iptv4cheap">Affordable IPTV Plans</a></li>
+        </ul>
+      </div>
     </div>
 
     <!-- ✅ FAQ Section Visual Display -->
@@ -440,7 +468,7 @@
     <div class="cta-section">
       <h2>🇩🇪 Bereit für das #1 Rated Germany IPTV Erlebnis?</h2>
       <p>Alle deutschen Sender in HD. <strong>Kostenlose Testversion</strong> verfügbar.</p>
-      <button class="region-btn" onclick="window.open('https://wa.me/212600160196?text=I%20want%20a%20free%20trial%20for%20German%20IPTV%20(german-iptv)','_blank')">🚀 Kostenlose Testversion Starten</button>
+      <button class="region-btn" onclick="window.open('https://wa.me/212600160196?text=I%20want%20a%20free%20trial%20for%20German%20IPTV%20(german-iptv)','_blank','noopener,noreferrer')">🚀 Kostenlose Testversion Starten</button>
     </div>
   </div>
 </section>
@@ -448,12 +476,12 @@
 <footer>
   <div class="container">
     <div class="footer-links">
-      <a href="index">Home</a> <a href="movies">Movies</a> <a href="channels">Channels</a> <a href="pricing">Pricing</a> <a href="reseller">Reseller</a> <a href="faq">FAQ</a> <a href="contact">Contact</a> <a href="about">About</a> <a href="terms">Terms</a> <a href="privacy">Privacy</a>
+      <a href="/">Home</a> <a href="/movies">Movies</a> <a href="/channels">Channels</a> <a href="/pricing">Pricing</a> <a href="/reseller">Reseller</a> <a href="/blog">Blog</a> <a href="/faq">FAQ</a> <a href="/contact-support">Contact</a> <a href="/about">About</a> <a href="/devices">Devices</a> <a href="/terms">Terms</a> <a href="/privacy">Privacy</a>
     </div>
     <div class="payment-methods"><i class="fab fa-cc-visa"></i> <i class="fab fa-cc-mastercard"></i> <i class="fab fa-cc-paypal"></i> <i class="fab fa-cc-amex"></i></div>
-    <p style="margin:20px 0;">© 2027 SolaraTV — #1 Rated Germany IPTV Service Provider — 25.000+ Live Sender in HD</p>
+    <p style="margin:20px 0;">© 2027 SolaraTV (solaratv.tv) — #1 Rated Germany IPTV Service Provider — 25.000+ Live Sender in HD</p>
     <p>Frankfurt • Berlin • München • Düsseldorf • Hamburg • Deutschland • Weltweit</p>
-    <a href="https://wa.me/212600160196" class="whatsapp-float"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://wa.me/212600160196" target="_blank" rel="noopener noreferrer" class="whatsapp-float"><i class="fab fa-whatsapp"></i></a>
   </div>
 </footer>
 

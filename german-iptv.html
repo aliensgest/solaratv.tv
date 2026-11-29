@@ -162,7 +162,8 @@
     .channel-list li i { color: var(--accent-gold); width: 16px; font-size: 0.7rem; }
     .quality-tag { background: rgba(255,215,0,0.15); color: var(--accent-gold); padding: 2px 8px; border-radius: 10px; font-size: 0.6rem; font-weight: 600; margin-left: auto; }
     
-    .pricing-card { text-align: center; position: relative; }
+    .pricing-card { text-align: center; position: relative; cursor: pointer; }
+    .pricing-card:focus-visible { outline: 2px solid var(--accent-gold); outline-offset: 2px; }
     .popular-badge { position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: linear-gradient(135deg, var(--accent-gold), #B8860B); color: #0A0A0A; padding: 3px 12px; border-radius: 30px; font-size: 0.65rem; font-weight: bold; white-space: nowrap; }
     .plan-name { font-size: 1.3rem; font-weight: 700; }
     .plan-price { font-size: 1.8rem; font-weight: 800; color: var(--accent-gold); margin: 10px 0 6px; }
@@ -305,7 +306,7 @@
   <div class="container">
     <h2 class="section-title">💰 IPTV Kaufen – Flexible Abo-Optionen &amp; Bestes Preis-Leistungs-Verhältnis</h2>
     <div class="pricing-grid">
-      <div class="pricing-card">
+      <div class="pricing-card" role="button" tabindex="0" data-wa-msg="I want the German plan 1 month plan (€16)&#10;Ich möchte den deutschen Tarif 1 Monat (€16)">
         <div class="plan-name">Monatlich</div>
         <div class="plan-price">€16 <span>/ 1 Monat</span></div>
         <ul class="plan-features">
@@ -314,9 +315,10 @@
           <li><i class="fas fa-check"></i> HD &amp; 4K Qualität</li>
           <li><i class="fas fa-check"></i> 24/7 Support</li>
         </ul>
-        <button class="plan-btn" onclick="window.open('https://wa.me/212600160196?text=' + encodeURIComponent('I want the German plan 1 month plan (€16)\nIch möchte den deutschen Tarif 1 Monat (€16) - 1 month plan'),'__blank','noopener,noreferrer')">Jetzt Wählen (€16)</button>
+        <button type="button" class="plan-btn">Jetzt Wählen (€16)</button>
       </div>
-      <div class="pricing-card">
+
+      <div class="pricing-card" role="button" tabindex="0" data-wa-msg="I want the German plan 3 months plan (€33)&#10;Ich möchte den deutschen Tarif 3 Monate (€33)">
         <div class="plan-name">Vierteljährlich</div>
         <div class="plan-price">€33 <span>/ 3 Monate</span></div>
         <ul class="plan-features">
@@ -325,9 +327,10 @@
           <li><i class="fas fa-check"></i> HD &amp; 4K Qualität</li>
           <li><i class="fas fa-check"></i> Priority Support</li>
         </ul>
-        <button class="plan-btn" onclick="window.open('https://wa.me/212600160196?text=' + encodeURIComponent('I want the German plan 3 months plan (€33)\nIch möchte den deutschen Tarif 3 Monate (€33) - 3 months plan'),'_blank','noopener,noreferrer')">Jetzt Wählen (€33)</button>
+        <button type="button" class="plan-btn">Jetzt Wählen (€33)</button>
       </div>
-      <div class="pricing-card popular">
+
+      <div class="pricing-card popular" role="button" tabindex="0" data-wa-msg="I want the German plan 6 months plan (€50)&#10;Ich möchte den deutschen Tarif 6 Monate (€50)">
         <div class="popular-badge">⭐ MEIST GEKAUFT</div>
         <div class="plan-name">Halbjährlich</div>
         <div class="plan-price">€50 <span>/ 6 Monate</span></div>
@@ -337,9 +340,10 @@
           <li><i class="fas fa-check"></i> HD &amp; 4K Qualität</li>
           <li><i class="fas fa-check"></i> VIP Support</li>
         </ul>
-        <button class="plan-btn" onclick="window.open('https://wa.me/212600160196?text=' + encodeURIComponent('I want the German plan 6 months plan (€50)\nIch möchte den deutschen Tarif 6 Monate (€50) - 6 months plan'),'_blank','noopener,noreferrer')">Jetzt Wählen (€50)</button>
+        <button type="button" class="plan-btn">Jetzt Wählen (€50)</button>
       </div>
-      <div class="pricing-card">
+
+      <div class="pricing-card" role="button" tabindex="0" data-wa-msg="I want the German plan 12 months plan (€78)&#10;Ich möchte den deutschen Tarif 12 Monate (€78)">
         <div class="plan-name">Jährlich</div>
         <div class="plan-price">€78 <span>/ 12 Monate</span></div>
         <ul class="plan-features">
@@ -348,7 +352,7 @@
           <li><i class="fas fa-check"></i> HD &amp; 4K Qualität</li>
           <li><i class="fas fa-check"></i> Platinum Support</li>
         </ul>
-        <button class="plan-btn" onclick="window.open('https://wa.me/212600160196?text=' + encodeURIComponent('I want the German plan 12 months plan (€78)\nIch möchte den deutschen Tarif 12 Monate (€78) - 12 months plan'),'_blank','noopener,noreferrer')">Jetzt Wählen (€78)</button>
+        <button type="button" class="plan-btn">Jetzt Wählen (€78)</button>
       </div>
     </div>
   </div>
@@ -486,6 +490,31 @@
 </footer>
 
 <script>
+  // Make entire pricing card open WhatsApp with plan message
+  (function() {
+    const waPhone = '212600160196';
+    document.querySelectorAll('.pricing-card[data-wa-msg]').forEach(function(card) {
+      const msg = card.getAttribute('data-wa-msg');
+      const openWa = function() {
+        window.open('https://wa.me/' + waPhone + '?text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer');
+      };
+      card.addEventListener('click', openWa);
+      card.addEventListener('keydown', function(e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          openWa();
+        }
+      });
+      const btn = card.querySelector('.plan-btn');
+      if (btn) {
+        btn.addEventListener('click', function(e) {
+          e.stopPropagation();
+          openWa();
+        });
+      }
+    });
+  })();
+
   // .html aus Links entfernen
   (function() {
     if (location.pathname.endsWith('.html')) {

@@ -15,9 +15,9 @@
   {
     "@context": "https://schema.org",
     "@type": "Service",
-    "name": "IPTV Canada – Best IPTV Subscription with Free Trial 2027 – SolaraTV",
+    "name": "IPTV Canada – Best IPTV Subscription with Free Trial – SolaraTV",
     "image": "https://i.ibb.co/SXd3LdSn/1780226940271.png",
-    "description": "IPTV Canada: the best IPTV subscription for live channels and 4K sports. A Canadian IPTV service with local servers, Interac and a free trial.",
+    "description": "IPTV Canada: the best IPTV subscription for 54000+ live channels and 4K sports. A Canadian IPTV service with local servers, Interac and a free trial.",
     "url": "https://www.solaratv.tv/iptv-canada",
     "provider": {
       "@type": "Organization",
@@ -34,7 +34,7 @@
     "areaServed": ["CA", "US", "GB", "AU", "DE", "FR", "ES", "IT", "NL", "AE", "SA"],
     "offers": {
       "@type": "Offer",
-      "description": "IPTV Canada Subscription 2027",
+      "description": "IPTV Canada Subscription",
       "priceCurrency": "CAD",
       "availability": "https://schema.org/InStock",
       "hasMerchantReturnPolicy": {
@@ -55,8 +55,7 @@
     "alternateName": "SOLARA TV",
     "url": "https://www.solaratv.tv",
     "logo": "https://i.ibb.co/SXd3LdSn/1780226940271.png",
-    "description": "IPTV Canada – Best IPTV Subscription with Free Trial 2027 – SolaraTV",
-    "foundingDate": "2020"
+    "description": "IPTV Canada – Best IPTV Subscription with Free Trial – SolaraTV"
   }
   </script>
 
@@ -68,10 +67,10 @@
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "What is IPTV Canada and how does it work in 2027?",
+        "name": "What is IPTV Canada and how does it work?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "IPTV Canada delivers live channels and on-demand streams over your internet connection. SolaraTV provides a wide selection of live channels, 4K sports coverage, local Canadian server routing, Interac support, and a free trial."
+          "text": "IPTV Canada delivers live channels and on-demand streams over your internet connection. SolaraTV provides 54,000+ live channels, 4K sports coverage, local Canadian server routing, Interac support, and a free trial."
         }
       },
       {
@@ -104,9 +103,9 @@
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>IPTV Canada – Best IPTV Subscription with Free Trial 2027 – SolaraTV</title>
-  <meta name="description" content="IPTV Canada: the best IPTV subscription for live channels and 4K sports. A Canadian IPTV service with local servers, Interac and a free trial.">
-  <meta name="keywords" content="iptv canada, best iptv subscription canada 2027, iptv canada free trial, live channels canada, 4k sports iptv canada, interac iptv canada, solaratv canada">
+  <title>IPTV Canada – Best IPTV Subscription with Free Trial – SolaraTV</title>
+  <meta name="description" content="IPTV Canada: the best IPTV subscription for 54000+ live channels and 4K sports. A Canadian IPTV service with local servers, Interac and a free trial.">
+  <meta name="keywords" content="iptv canada, best iptv subscription canada, iptv canada free trial, 54000 live channels canada, 4k sports iptv canada, interac iptv canada, solaratv canada">
   <meta name="robots" content="index, follow, max-image-preview:large">
 
   <link rel="canonical" href="https://www.solaratv.tv/iptv-canada">
@@ -115,15 +114,15 @@
   <link rel="alternate" hreflang="x-default" href="https://www.solaratv.tv/iptv-canada">
 
   <meta property="og:locale" content="en_CA">
-  <meta property="og:title" content="IPTV Canada – Best IPTV Subscription with Free Trial 2027 – SolaraTV">
-  <meta property="og:description" content="IPTV Canada: the best IPTV subscription for live channels and 4K sports. A Canadian IPTV service with local servers, Interac and a free trial.">
+  <meta property="og:title" content="IPTV Canada – Best IPTV Subscription with Free Trial – SolaraTV">
+  <meta property="og:description" content="IPTV Canada: the best IPTV subscription for 54000+ live channels and 4K sports. A Canadian IPTV service with local servers, Interac and a free trial.">
   <meta property="og:image" content="https://i.ibb.co/SXd3LdSn/1780226940271.png">
   <meta property="og:url" content="https://www.solaratv.tv/iptv-canada">
   <meta property="og:type" content="website">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="IPTV Canada – Best IPTV Subscription with Free Trial 2027 – SolaraTV">
-  <meta name="twitter:description" content="IPTV Canada: the best IPTV subscription for live channels and 4K sports. A Canadian IPTV service with local servers, Interac and a free trial.">
+  <meta name="twitter:title" content="IPTV Canada – Best IPTV Subscription with Free Trial – SolaraTV">
+  <meta name="twitter:description" content="IPTV Canada: the best IPTV subscription for 54000+ live channels and 4K sports. A Canadian IPTV service with local servers, Interac and a free trial.">
   <meta name="twitter:image" content="https://i.ibb.co/SXd3LdSn/1780226940271.png">
   
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" media="print" onload="this.media='all'">
@@ -306,4 +305,513 @@
     .faq-question {
       width: 100%;
       background: transparent;
-      border: none
+      border: none;
+      padding: 18px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+      cursor: pointer;
+      color: var(--accent-gold);
+      font-size: 0.95rem;
+      font-weight: 600;
+      text-align: left;
+      font-family: inherit;
+      transition: color 0.3s;
+    }
+    .faq-question:hover { color: #FFA500; }
+    .faq-question i {
+      font-size: 0.85rem;
+      transition: transform 0.35s ease;
+      color: var(--accent-gold);
+      flex-shrink: 0;
+    }
+    .faq-item.active .faq-question i { transform: rotate(180deg); }
+    
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease, padding 0.3s ease;
+      padding: 0 24px;
+    }
+    .faq-item.active .faq-answer {
+      max-height: 500px;
+      padding: 0 24px 20px;
+    }
+    .faq-answer p {
+      color: #bbb;
+      font-size: 0.85rem;
+      line-height: 1.7;
+      border-top: 1px solid rgba(255,215,0,0.2);
+      padding-top: 15px;
+    }
+    .faq-answer strong { color: var(--accent-gold); }
+    
+    footer { padding: 40px 0 25px; text-align: center; background: #050505; border-top: 1px solid var(--accent-gold); margin-top: 50px; width: 100%; }
+    .footer-links { display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; margin-bottom: 20px; }
+    .footer-links a { color: #aaa; text-decoration: none; font-size: 0.7rem; }
+    .footer-links a:hover { color: var(--accent-gold); }
+    .payment-methods i { font-size: 1.5rem; margin: 0 10px; color: #666; }
+    .whatsapp-float { position: fixed; bottom: 20px; right: 20px; background: #25D366; width: 48px; height: 48px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; color: white; text-decoration: none; z-index: 99; box-shadow: 0 5px 20px rgba(37,211,102,0.5); }
+    
+    @media (max-width: 768px) { 
+      .nav-links, .cta-buttons { display: none; } 
+      .hero h1 { font-size: 1.3rem; } 
+      .container { padding: 0 15px; }
+      .hero-banner-image { max-width: 100%; margin: 15px auto; }
+      .section-title { font-size: 1.4rem; }
+      .seo-content { padding: 25px 20px; }
+      .hockey-wrapper { grid-template-columns: 1fr; padding: 25px 20px; gap: 25px; }
+      .hockey-text h2 { font-size: 1.4rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="index" class="logo">SolaraTV</a>
+    <div class="nav-links">
+      <a href="index">Home</a>
+      <a href="movies">Movies</a>
+      <a href="channels">Channels</a>
+      <a href="watch-fifa-world-cup-2026-online" class="worldcup-link">🌍 Live Sports</a>
+      <a href="pricing">Pricing</a>
+      <a href="reseller">Reseller</a>
+      <a href="faq">FAQ</a>
+      <a href="contact">Contact</a>
+      <a href="about">About</a>
+      <a href="terms">Terms</a>
+      <a href="privacy">Privacy</a>
+    </div>
+    <div class="cta-buttons">
+      <button class="btn-primary" onclick="window.open('https://wa.me/212600160196?text=I%20want%20a%20free%20trial%20for%20IPTV%20Canada','_blank','noopener,noreferrer')">Free Trial</button>
+      <button class="btn-whatsapp" onclick="window.open('https://wa.me/212600160196?text=I%20want%20to%20subscribe%20to%20IPTV%20Canada','_blank','noopener,noreferrer')">WhatsApp</button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero-content">
+    <div class="trustscore-badge"><i class="fas fa-crown"></i> Local Servers • Interac • Free Trial</div>
+    <h1>IPTV Canada – <span>Best IPTV Subscription with Free Trial</span></h1>
+    <p>IPTV Canada: the best IPTV subscription for <strong>54,000+ live channels</strong> and <strong>4K sports</strong>. A Canadian IPTV service with <strong>local servers</strong>, <strong>Interac</strong> and a <strong>free trial</strong>.</p>
+    
+    <div class="hero-badges">
+      <span class="hero-badge">✔ 54,000+ Live Channels</span>
+      <span class="hero-badge">✔ Local Canadian Servers &amp; Interac</span>
+      <span class="hero-badge">✔ Free Trial Available</span>
+    </div>
+    
+    <div class="hero-banner-image">
+      <img src="https://i.ibb.co/SXd3LdSn/1780226940271.png" alt="SolaraTV - IPTV Canada Best IPTV Subscription with Free Trial">
+    </div>
+    
+    <div class="stats-row">
+      <div class="stat-item"><div class="stat-number">54,000+</div><div class="stat-label">Live Channels</div></div>
+      <div class="stat-item"><div class="stat-number">4K / HD</div><div class="stat-label">4K Sports &amp; TV</div></div>
+      <div class="stat-item"><div class="stat-number">120,000+</div><div class="stat-label">Movies &amp; Series</div></div>
+      <div class="stat-item"><div class="stat-number">Interac</div><div class="stat-label">Local Servers &amp; Trial</div></div>
+    </div>
+    <button class="hero-btn" onclick="window.open('https://wa.me/212600160196?text=I%20want%20a%20free%20trial%20for%20IPTV%20Canada','_blank','noopener,noreferrer')">🚀 Start Your Free Canada Trial</button>
+  </div>
+</section>
+
+<!-- HOCKEY & 4K SPORTS FEATURE SECTION -->
+<section class="hockey-section">
+  <div class="container">
+    <div class="hockey-wrapper">
+      <div class="hockey-image">
+        <img src="https://i.ibb.co/N6kkvB1F/xlarge-hockey-sport-canada-1544850-8254302415.jpg" alt="Canadian Ice Hockey & 4K Sports IPTV Canada SolaraTV">
+      </div>
+      <div class="hockey-text">
+        <h2>🏒 Canadian Hockey &amp; 4K Sports</h2>
+        <p>Experience live Canadian ice hockey and major 4K sports coverage with <strong>IPTV Canada</strong> by SolaraTV. Enjoy smooth streams across regular seasons, playoffs, and championship nights with local Canadian server routing.</p>
+        <ul>
+          <li><i class="fas fa-check-circle"></i> Live ice hockey, football, basketball, and baseball streams</li>
+          <li><i class="fas fa-check-circle"></i> Bilingual English and French Canadian sports coverage</li>
+          <li><i class="fas fa-check-circle"></i> Local Canadian server nodes for steady 4K &amp; HD playback</li>
+          <li><i class="fas fa-check-circle"></i> Convenient Interac support and free trial access</li>
+          <li><i class="fas fa-check-circle"></i> Compatible with Smart TVs, TV sticks, mobile, and desktop</li>
+        </ul>
+        <button class="hero-btn hockey-cta" onclick="window.open('https://wa.me/212600160196?text=I%20want%20a%20free%20trial%20for%204K%20sports%20on%20IPTV%20Canada','_blank','noopener,noreferrer')">🚀 Request Free 4K Trial</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEVICES -->
+<section style="padding: 60px 0;">
+  <div class="container">
+    <h2 class="section-title">Stream Anywhere, Anytime Across Canada</h2>
+    <p class="section-sub">Your IPTV Canada subscription works across popular home and mobile streaming devices with straightforward setup.</p>
+    <div class="devices-grid">
+      <div class="device-card"><i class="fas fa-fire"></i><span>TV Sticks</span></div>
+      <div class="device-card"><i class="fab fa-android"></i><span>Android TV</span></div>
+      <div class="device-card"><i class="fab fa-apple"></i><span>Apple Devices</span></div>
+      <div class="device-card"><i class="fas fa-tv"></i><span>Smart TVs</span></div>
+      <div class="device-card"><i class="fas fa-tv"></i><span>4K TV Displays</span></div>
+      <div class="device-card"><i class="fas fa-tv"></i><span>Streaming Boxes</span></div>
+      <div class="device-card"><i class="fas fa-cast"></i><span>Cast Devices</span></div>
+      <div class="device-card"><i class="fas fa-microchip"></i><span>Media Hubs</span></div>
+      <div class="device-card"><i class="fab fa-windows"></i><span>Windows &amp; Mac</span></div>
+      <div class="device-card"><i class="fas fa-mobile-alt"></i><span>iOS &amp; Android</span></div>
+      <div class="device-card"><i class="fas fa-satellite-dish"></i><span>Set-Top Boxes</span></div>
+      <div class="device-card"><i class="fas fa-tablet-alt"></i><span>Tablets</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW TO -->
+<section style="padding: 30px 0;">
+  <div class="container">
+    <h2 class="section-title">How to Get Started with IPTV Canada?</h2>
+    <p class="section-sub">Simple Steps with a Free Trial Option</p>
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-num">1</div>
+        <h4>Request a Free Trial</h4>
+        <p>Reach out on WhatsApp to test our 54,000+ live channels and 4K sports streams on your device before choosing a plan.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">2</div>
+        <h4>Select Your Plan &amp; Pay via Interac</h4>
+        <p>Choose a flexible subscription period and complete payment easily with Interac or supported methods.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">3</div>
+        <h4>Start Streaming in HD &amp; 4K</h4>
+        <p>Follow our quick setup guide to enter your access details and start watching live TV, sports, and VOD.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES / WHY CHOOSE -->
+<section style="padding: 60px 0;">
+  <div class="container">
+    <h2 class="section-title">✨ Why SolaraTV Delivers a Top IPTV Canada Subscription</h2>
+    <p class="section-sub">Local Canadian servers, Interac convenience, 54,000+ live channels, and a free trial.</p>
+    <div class="features-grid">
+      <div class="feature-card"><i class="fas fa-tv"></i><h4>54,000+ Live Channels</h4><p>Extensive Canadian and international channel lineup in HD and 4K quality.</p></div>
+      <div class="feature-card"><i class="fas fa-hockey-puck"></i><h4>4K Sports Streaming</h4><p>Smooth high-frame-rate sports coverage designed for major events and peak hours.</p></div>
+      <div class="feature-card"><i class="fas fa-server"></i><h4>Local Canadian Servers</h4><p>Optimized routing for viewers across Canada to keep latency low and streams steady.</p></div>
+      <div class="feature-card"><i class="fas fa-university"></i><h4>Interac Friendly</h4><p>Simple, familiar payment support tailored for Canadian subscribers.</p></div>
+      <div class="feature-card"><i class="fas fa-gift"></i><h4>Free Trial Available</h4><p>Try the IPTV Canada service first to check speed and quality on your setup.</p></div>
+      <div class="feature-card"><i class="fas fa-headset"></i><h4>24/7 Support</h4><p>Responsive assistance via WhatsApp for setup and playback questions.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CANADA STREAMING CATEGORIES -->
+<section style="padding: 60px 0; background: linear-gradient(135deg, #0D0D0D, #111);">
+  <div class="container">
+    <h2 class="section-title">🇨🇦 IPTV Canada – Complete Streaming Categories</h2>
+    <p class="section-sub">Explore sports, English &amp; French Canadian entertainment, news, and on-demand titles.</p>
+    
+    <div class="channels-grid">
+      <div class="channel-category">
+        <div class="category-header">
+          <i class="fas fa-hockey-puck"></i>
+          <h3>🏒 Canadian &amp; 4K Sports</h3>
+        </div>
+        <ul class="channel-list">
+          <li><i class="fas fa-check-circle"></i><span>Live Ice Hockey &amp; Playoff Streams</span><span class="quality-tag">4K / HD</span></li>
+          <li><i class="fas fa-check-circle"></i><span>Canadian &amp; Pro Football Coverage</span><span class="quality-tag">HD</span></li>
+          <li><i class="fas fa-check-circle"></i><span>Basketball &amp; Court Game Feeds</span><span class="quality-tag">HD</span></li>
+          <li><i class="fas fa-check-circle"></i><span>Baseball Season &amp; Series Streams</span><span class="quality-tag">HD</span></li>
+          <li><i class="fas fa-check-circle"></i><span>Soccer, Curling &amp; Winter Sports</span><span class="quality-tag">4K / HD</span></li>
+          <li><i class="fas fa-check-circle"></i><span>Bilingual English &amp; French Sports</span><span class="quality-tag">HD</span></li>
+        </ul>
+      </div>
+
+      <div class="channel-category">
+        <div class="category-header">
+          <i class="fas fa-tv"></i>
+          <h3>📺 Canadian English TV &amp; Entertainment</h3>
+        </div>
+        <ul class="channel-list">
+          <li><i class="fas fa-check-circle"></i><span>National &amp; Regional Canadian TV</span><span class="quality-tag">HD</span></li>
+          <li><i class="fas fa-check-circle"></i><span>Drama, Comedy &amp; Variety Channels</span><span class="quality-tag">HD</span></li>
+          <li><i class="fas fa-check-circle"></i><span>Movies &amp; Cinema Streams</span><span class="quality-tag">4K / HD</span></li>
+          <li><i class="fas fa-check-circle"></i><span>Lifestyle, Home &amp; Cooking Shows</span><span class="quality-tag">HD</span></li>
+          <li><i class="fas fa-check-circle"></i><span>Documentaries &amp; Cultural Programming</span><span class="quality-tag">HD</span></li>
+          <li><i class="fas fa-check-circle"></i><span>Kids &amp; Family Channels</span><span class="quality-tag">HD</span></li>
+        </ul>
+      </div>
+
+      <div class="channel-category">
+        <div class="category-header">
+          <i class="fas fa-newspaper"></i>
+          <h3>📰 Canadian &amp; Global News</h3>
+        </div>
+        <ul class="channel-list">
+          <li><i class="fas fa-check-circle"></i><span>24/7 Canadian National News</span><span class="quality-tag">HD</span></li>
+          <li><i class="fas fa-check-circle"></i><span>Provincial &amp; City News Bulletins</span><span class="quality-tag">HD</span></li>
+          <li><i class="fas fa-check-circle"></i><span>Business, Finance &amp; Market Updates</span><span class="quality-tag">HD</span></li>
+          <li><i class="fas fa-check-circle"></i><span>Public Affairs &amp; Parliament Feeds</span><span class="quality-tag">HD</span></li>
+          <li><i class="fas fa-check-circle"></i><span>International News Coverage</span><span class="quality-tag">HD</span></li>
+        </ul>
+      </div>
+
+      <div class="channel-category">
+        <div class="category-header">
+          <i class="fas fa-language"></i>
+          <h3>🇫🇷 French Channels for Québec</h3>
+        </div>
+        <ul class="channel-list">
+          <li><i class="fas fa-check-circle"></i><span>Québec Broadcast &amp; Regional TV</span><span class="quality-tag">HD</span></li>
+          <li><i class="fas fa-check-circle"></i><span>French Sports &amp; Match Coverage</span><span class="quality-tag">HD</span></li>
+          <li><i class="fas fa-check-circle"></i><span>French News &amp; Current Affairs</span><span class="quality-tag">HD</span></li>
+          <li><i class="fas fa-check-circle"></i><span>Québec Drama, Series &amp; Talk Shows</span><span class="quality-tag">HD</span></li>
+          <li><i class="fas fa-check-circle"></i><span>Francophone Culture &amp; Lifestyle</span><span class="quality-tag">HD</span></li>
+        </ul>
+      </div>
+
+      <div class="channel-category">
+        <div class="category-header">
+          <i class="fas fa-film"></i>
+          <h3>🎬 120,000+ Movies &amp; Series VOD</h3>
+        </div>
+        <ul class="channel-list">
+          <li><i class="fas fa-check-circle"></i><span>Feature Films &amp; Classic Cinema</span><span class="quality-tag">4K / HD</span></li>
+          <li><i class="fas fa-check-circle"></i><span>Complete Series &amp; Box Sets</span><span class="quality-tag">HD</span></li>
+          <li><i class="fas fa-check-circle"></i><span>English &amp; French Audio Options</span><span class="quality-tag">HD</span></li>
+          <li><i class="fas fa-check-circle"></i><span>On-Demand Anytime Playback</span><span class="quality-tag">HD</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CITIES / COVERAGE -->
+<section class="cities-section">
+  <div class="container">
+    <h2 class="section-title">Coast-to-Coast Coverage Across Canada</h2>
+    <p class="section-sub">Local Canadian Server Routing</p>
+    <p>Serving viewers across Canada including <strong>Toronto, Montreal, Vancouver, Calgary, Edmonton, Ottawa, Winnipeg, Quebec City, Hamilton, Kitchener, London, Victoria, Halifax, Saskatoon, Regina, Windsor, Mississauga, Brampton, Surrey, Laval, Burnaby, Richmond, Markham, Vaughan, Gatineau, Oakville, Burlington, Barrie, and Kelowna</strong>.</p>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section style="padding: 60px 0;">
+  <div class="container">
+    <h2 class="section-title">What Canadian Viewers Say About SolaraTV</h2>
+    <p class="section-sub">Feedback from subscribers using IPTV Canada on home and mobile screens.</p>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"The stream stability and sports picture quality are impressive, and support replies quickly whenever I have a setup question."</p>
+        <div class="author">Michael S. — Toronto, ON</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"Starting with a free trial made testing easy. Smooth playback on my TV and fast responses from the team."</p>
+        <div class="author">Sarah M. — Vancouver, BC</div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"Great mix of English and French programming plus a huge VOD library. Interac made getting set up simple."</p>
+        <div class="author">Emily R. — Montreal, QC</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESELLER -->
+<section style="padding: 30px 0;">
+  <div class="container">
+    <div class="reseller-section">
+      <h2>💼 IPTV Reseller Program in Canada</h2>
+      <p>Interested in launching an IPTV reseller business in Canada? Connect with SolaraTV on WhatsApp to learn about wholesale credit options, panel management, and ongoing dealer support.</p>
+      <button class="region-btn" onclick="window.open('https://wa.me/212600160196?text=I%20want%20to%20become%20an%20IPTV%20reseller%20in%20Canada','_blank','noopener,noreferrer')">Start IPTV Business</button>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section style="padding: 30px 0;">
+  <div class="container">
+    <div class="cta-section">
+      <h2>Ready to Try IPTV Canada with a Free Trial?</h2>
+      <p>Access 54,000+ live channels, 4K sports coverage, local Canadian servers, and Interac support with SolaraTV.</p>
+      <button class="region-btn" onclick="window.open('https://wa.me/212600160196?text=I%20want%20a%20free%20trial%20for%20IPTV%20Canada','_blank','noopener,noreferrer')">🚀 Start Free Trial</button>
+      <button class="region-btn" style="margin-left:10px; background:transparent; border:2px solid var(--accent-gold); color:var(--accent-gold);" onclick="window.location.href='pricing'">View Plans</button>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section style="padding: 60px 0;">
+  <div class="container">
+    <h2 class="section-title">IPTV Canada Guides &amp; Setup Resources</h2>
+    <p class="section-sub">Helpful guides and country pages linked across SolaraTV.</p>
+    <div class="blog-grid">
+      <div class="blog-card">
+        <h4>Fire TV Stick &amp; Device Setup Guide</h4>
+        <p>Learn how to configure streaming sticks, smart TVs, and media players for smooth HD and 4K playback.</p>
+        <a href="firestick-iptv-best" class="read-more">Explore Firestick Guide »</a>
+      </div>
+      <div class="blog-card">
+        <h4>Hardware, App &amp; Player Guides</h4>
+        <p>Compare player setups and device guides across Smart TVs, Google TV, and mobile streaming apps.</p>
+        <a href="iptv-hardware-app-guide" class="read-more">View App &amp; Hardware Guide »</a>
+      </div>
+      <div class="blog-card">
+        <h4>Regional IPTV Pages &amp; Value Plans</h4>
+        <p>Browse our dedicated regional pages for Australia, USA, UK, and Germany or check budget-friendly options.</p>
+        <a href="iptv4cheap" class="read-more">See Value Options »</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE / SEO CONTENT + INTERNAL LINKS -->
+<section>
+  <div class="container">
+    <div class="seo-content">
+      <h2>🇨🇦 IPTV Canada – Best IPTV Subscription with Free Trial</h2>
+      <p><strong>IPTV Canada: the best IPTV subscription for 54,000+ live channels and 4K sports.</strong> SolaraTV provides a Canadian IPTV service built with <strong>local servers</strong>, <strong>Interac</strong> support, and a <strong>free trial</strong> so you can evaluate streaming quality across your household devices.</p>
+      
+      <h3>⚡ Local Canadian Servers &amp; Smooth Streaming</h3>
+      <p>Our <strong>local Canadian server routing</strong> is designed to reduce latency and support consistent playback during busy evening hours and live sporting events. Combined with adaptive bitrate delivery, viewers can enjoy <strong>54,000+ live channels</strong> and <strong>120,000+ VOD titles</strong> in HD and 4K.</p>
+      
+      <h3>💳 Interac Convenience &amp; Free Trial Access</h3>
+      <p>Canadian subscribers appreciate straightforward options without rigid long-term lock-ins. With <strong>Interac</strong> support and a <strong>free trial</strong> available on request, you can test channel responsiveness and device setup before committing.</p>
+      
+      <h3>🏆 4K Sports &amp; Bilingual Entertainment</h3>
+      <p>Follow live Canadian and international sports in <strong>4K and HD</strong> alongside English and French programming tailored for households across provinces and territories.</p>
+      <ul>
+        <li><strong>54,000+ Live Channels</strong> – Broad coverage of sports, news, and entertainment</li>
+        <li><strong>4K Sports Streams</strong> – High-clarity sports coverage for major events</li>
+        <li><strong>Local Servers &amp; Interac</strong> – Tailored for Canadian convenience and reliability</li>
+        <li><strong>Free Trial</strong> – Test compatibility before subscribing</li>
+      </ul>
+
+      <h3>🔗 Related SolaraTV Pages &amp; Recent Guides</h3>
+      <p>Explore our recently updated regional pages and setup guides:</p>
+      <div class="related-links">
+        <a href="iptv-australia">🇦🇺 IPTV Australia</a>
+        <a href="iptv-usa">🇺🇸 IPTV USA</a>
+        <a href="uk-iptv">🇬🇧 UK IPTV</a>
+        <a href="german-iptv">🇩🇪 German IPTV</a>
+        <a href="firestick-iptv-best">🔥 Firestick IPTV Guide</a>
+        <a href="iptv-smarters-pro-guide">📱 Smarters Pro Guide</a>
+        <a href="iptv-google-tv-guide">📺 Google TV Guide</a>
+        <a href="setup-iptv-smart-tv">🖥️ Smart TV Setup</a>
+        <a href="iptv4cheap">💡 IPTV4Cheap</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="padding: 60px 0;">
+  <div class="container">
+    <h2 class="section-title">Frequently Asked Questions – IPTV Canada</h2>
+    <p class="section-sub">Key answers about our Canadian IPTV subscription, local servers, Interac, and free trial.</p>
+    
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>What is included with IPTV Canada from SolaraTV?</span>
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          <p>IPTV Canada includes access to <strong>54,000+ live channels</strong>, <strong>120,000+ movies and series</strong>, <strong>4K sports</strong> coverage, local Canadian server routing, Interac support, and a free trial option.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>How do I get a free trial for IPTV Canada?</span>
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          <p>Contact our team on WhatsApp and request a <strong>free trial</strong> for IPTV Canada. You can test channel stability, 4K sports streams, and device compatibility before subscribing.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>Do you support Interac and local Canadian servers?</span>
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          <p>Yes. SolaraTV uses <strong>local Canadian servers</strong> to support low-latency streaming across Canada and supports <strong>Interac</strong> for convenient Canadian payments.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>Which devices can I use with IPTV Canada?</span>
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          <p>You can stream on Smart TVs, TV sticks, Android TV boxes, Apple devices, tablets, smartphones, and computers using a compatible IPTV player app. Check our <a href="iptv-hardware-app-guide" style="color:var(--accent-gold);">Hardware &amp; App Guide</a> or <a href="iptv-google-tv-guide" style="color:var(--accent-gold);">Google TV Guide</a> for setup details.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>How fast is support and activation?</span>
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          <p>Our support team is available 24/7 via WhatsApp to help with free trials, setup instructions, and streaming questions.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>Is a VPN required when using IPTV Canada?</span>
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          <p>A VPN is not mandatory, though some viewers use one for extra network privacy or to test routing on their home internet connection.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-links">
+      <a href="index">Home</a> <a href="movies">Movies</a> <a href="channels">Channels</a> <a href="iptv-canada">IPTV Canada</a> <a href="iptv-usa">IPTV USA</a> <a href="iptv-australia">IPTV Australia</a> <a href="pricing">Pricing</a> <a href="reseller">Reseller</a> <a href="faq">FAQ</a> <a href="contact">Contact</a> <a href="about">About</a> <a href="terms">Terms</a> <a href="privacy">Privacy</a>
+    </div>
+    <div class="payment-methods"><i class="fab fa-cc-visa"></i> <i class="fab fa-cc-mastercard"></i> <i class="fab fa-cc-paypal"></i> <i class="fab fa-cc-amex"></i></div>
+    <p style="margin:20px 0;">© 2027 SolaraTV — IPTV Canada – Best IPTV Subscription with Free Trial • 54,000+ Live Channels &amp; 4K Sports</p>
+    <p style="color:#666; font-size:0.75rem;">Local Canadian Servers • Interac Supported • Toronto • Vancouver • Montreal • Calgary • Halifax</p>
+    <a href="https://wa.me/212600160196" target="_blank" rel="noopener noreferrer" class="whatsapp-float"><i class="fab fa-whatsapp"></i></a>
+  </div>
+</footer>
+
+<script>
+  // إزالة .html من الروابط
+  (function() {
+    if (location.pathname.endsWith('.html')) {
+      history.replaceState({}, '', location.pathname.replace('.html', ''));
+    }
+    for (let link of document.querySelectorAll('a[href]')) {
+      let href = link.getAttribute('href');
+      if (href && href.includes('.html') && !href.includes('://')) {
+        link.setAttribute('href', href.replace('.html', ''));
+      }
+    }
+  })();
+
+  // FAQ Accordion - Toggle
+  document.querySelectorAll('.faq-question').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const item = btn.parentElement;
+      const isOpen = item.classList.contains('active');
+      
+      document.querySelectorAll('.faq-item').forEach(el => el.classList.remove('active'));
+      if (!isOpen) item.classList.add('active');
+    });
+  });
+</script>
+</body>
+</html>

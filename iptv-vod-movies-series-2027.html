@@ -162,7 +162,7 @@
       transform: scale(1.02);
       box-shadow: 0 15px 40px rgba(255,215,0,0.2);
     }
-    .hero-banner-image img { width: 100%; height: auto; display: block; pointer-events: none; user-select: none; }
+    .hero-banner-image img { width: 100%; height: auto; display: block; user-select: none; }
 
     .trustscore-badge { display: inline-block; background: linear-gradient(135deg, #1a1a2e, #16213e); padding: 8px 20px; border-radius: 50px; border: 1px solid var(--accent-gold); margin-bottom: 20px; font-size: 0.85rem; }
     .hero-badges { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 15px 0; }
@@ -333,7 +333,7 @@
       <a href="pricing">Pricing</a>
       <a href="reseller">Reseller</a>
       <a href="faq">FAQ</a>
-      <a href="contact">Contact</a>
+      <a href="contact-support">Contact</a>
       <a href="about">About</a>
       <a href="terms">Terms</a>
       <a href="privacy">Privacy</a>
@@ -359,7 +359,7 @@
     </div>
 
     <div class="hero-banner-image">
-      <img src="https://i.ibb.co/DDsYQdwP/1000166727.jpg" alt="SolaraTV - Best IPTV for Movies and Series 2027: VOD Libraries Compared">
+      <img src="https://i.ibb.co/DDsYQdwP/1000166727.jpg" alt="SolaraTV - Best IPTV for Movies and Series 2027: VOD Libraries Compared" loading="lazy" decoding="async">
     </div>
 
     <div class="stats-row">
@@ -597,7 +597,7 @@
 <footer>
   <div class="container">
     <div class="footer-links">
-      <a href="index">Home</a> <a href="movies">Movies</a> <a href="channels">Channels</a> <a href="iptv-canada">IPTV Canada</a> <a href="iptv-usa">IPTV USA</a> <a href="iptv-australia">IPTV Australia</a> <a href="pricing">Pricing</a> <a href="reseller">Reseller</a> <a href="faq">FAQ</a> <a href="contact">Contact</a> <a href="about">About</a> <a href="terms">Terms</a> <a href="privacy">Privacy</a>
+      <a href="index">Home</a> <a href="movies">Movies</a> <a href="channels">Channels</a> <a href="iptv-canada">IPTV Canada</a> <a href="iptv-usa">IPTV USA</a> <a href="iptv-australia">IPTV Australia</a> <a href="pricing">Pricing</a> <a href="reseller">Reseller</a> <a href="faq">FAQ</a> <a href="contact-support">Contact</a> <a href="about">About</a> <a href="terms">Terms</a> <a href="privacy">Privacy</a>
     </div>
     <div class="payment-methods"><i class="fab fa-cc-visa"></i> <i class="fab fa-cc-mastercard"></i> <i class="fab fa-cc-paypal"></i> <i class="fab fa-cc-amex"></i></div>
     <p style="margin:20px 0;">© 2027 SolaraTV — SolaraTV - Best IPTV for Movies and Series 2027: VOD Libraries Compared</p>
@@ -607,11 +607,8 @@
 </footer>
 
 <script>
-  // إزالة .html من الروابط
+  // تنظيف الروابط الداخلية من .html إن وُجدت
   (function() {
-    if (location.pathname.endsWith('.html')) {
-      history.replaceState({}, '', location.pathname.replace('.html', ''));
-    }
     for (let link of document.querySelectorAll('a[href]')) {
       let href = link.getAttribute('href');
       if (href && href.includes('.html') && !href.includes('://')) {

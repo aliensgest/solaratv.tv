@@ -14,8 +14,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 
   <!-- ✅ SEO UNIQUE TITLE & META (مستقل تماماً عن /home لضمان الفهرسة) -->
-  <title>Solara IPTV — Official Brand Guide, Streaming Infrastructure &amp; Platform Directory (2027)</title>
-  <meta name="description" content="Explore Solara IPTV (SolaraTV): brand architecture, 4K Ultra HD streaming technology, global server regions, supported devices, and complete directory of SolaraTV guides and services.">
+  <title>Solara IPTV — official SolaraTV Streaming IPTV Platform</title>
+  <meta name="description" content="Solara IPTV is the official streaming brand of SolaraTV, built to deliver ultra-stable 4K live channels, on-demand movies and series, EPG guide integration, and multi-device compatibility across Europe,CANADA  North America, Australia, and the Middle East.">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="author" content="SolaraTV">
 
@@ -30,32 +30,36 @@
 
   <!-- Open Graph -->
   <meta property="og:site_name" content="SolaraTV">
-  <meta property="og:title" content="Solara IPTV — Official Brand Guide &amp; Platform Directory">
-  <meta property="og:description" content="Learn about Solara IPTV by SolaraTV: 4K streaming infrastructure, regional nodes across UK, USA, Canada, Europe, Australia &amp; GCC, and direct navigation to all guides.">
+  <meta property="og:title" content="Solara IPTV — official SolaraTV Streaming IPTV Platform">
+  <meta property="og:description" content="Solara IPTV is the official streaming brand of SolaraTV, built to deliver ultra-stable 4K live channels, on-demand movies and series, EPG guide integration, and multi-device compatibility across Europe,CANADA  North America, Australia, and the Middle East.">
   <meta property="og:image" content="https://i.ibb.co/1G1CJ65v/1000098885.jpg">
   <meta property="og:url" content="https://www.solaratv.tv/solara-iptv">
   <meta property="og:type" content="article">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Solara IPTV — Official Brand Guide &amp; Platform Directory">
-  <meta name="twitter:description" content="Complete overview of Solara IPTV streaming platform, supported apps, and regional servers.">
+  <meta name="twitter:title" content="Solara IPTV — official SolaraTV Streaming IPTV Platform">
+  <meta name="twitter:description" content="Solara IPTV is the official streaming brand of SolaraTV, built to deliver ultra-stable 4K live channels, on-demand movies and series, EPG guide integration, and multi-device compatibility across Europe,CANADA  North America, Australia, and the Middle East.">
   <meta name="twitter:image" content="https://i.ibb.co/1G1CJ65v/1000098885.jpg">
 
-  <!-- ✅ STRUCTURED DATA (AboutPage + Brand Schema) -->
+  <!-- ✅ STRUCTURED DATA (Brand + AboutPage + FAQPage) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "AboutPage",
-    "name": "Solara IPTV — Official Brand Guide & Platform Directory",
+    "name": "Solara IPTV — official SolaraTV Streaming IPTV Platform",
     "url": "https://www.solaratv.tv/solara-iptv",
-    "description": "Brand profile, technical infrastructure overview, and full site directory for Solara IPTV by SolaraTV.",
+    "description": "Solara IPTV is the official streaming brand of SolaraTV, built to deliver ultra-stable 4K live channels, on-demand movies and series, EPG guide integration, and multi-device compatibility across Europe,CANADA  North America, Australia, and the Middle East.",
     "mainEntity": {
       "@type": "Brand",
       "name": "Solara IPTV",
-      "alternateName": ["SolaraTV", "SOLARA TV"],
+      "alternateName": ["SolaraTV", "SOLARA TV", "Solara IPTV Official"],
       "url": "https://www.solaratv.tv/solara-iptv",
-      "logo": "https://i.ibb.co/1G1CJ65v/1000098885.jpg"
+      "logo": "https://i.ibb.co/1G1CJ65v/1000098885.jpg",
+      "sameAs": [
+        "https://www.solaratv.tv/home",
+        "https://www.solaratv.tv/solara-iptv"
+      ]
     }
   }
   </script>
@@ -67,12 +71,13 @@
     :root {
       --bg: #0A0A0A;
       --surface: #121212;
-      --surface-2: #181818;
+      --surface-2: #171717;
       --gold: #FFD700;
       --gold-dark: #B8860B;
+      --green: #00C853;
       --text: #FFFFFF;
       --muted: #B8B8B8;
-      --border: rgba(255, 215, 0, 0.25);
+      --border: rgba(255, 215, 0, 0.24);
     }
 
     * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -80,15 +85,15 @@
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.65;
       overflow-x: hidden;
     }
 
-    .container { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
 
     /* ===== TOP BAR ===== */
     header {
-      background: rgba(10, 10, 10, 0.95);
+      background: rgba(10, 10, 10, 0.96);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--gold);
       position: sticky;
@@ -102,15 +107,24 @@
       align-items: center;
       gap: 12px;
     }
+    .brand-logo-wrap { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
     .brand-logo {
-      font-size: 1.5rem;
+      font-size: 1.45rem;
       font-weight: 800;
       background: linear-gradient(135deg, var(--gold), #FFA500);
       -webkit-background-clip: text;
       background-clip: text;
       color: transparent;
       text-decoration: none;
-      letter-spacing: 0.5px;
+    }
+    .official-tag {
+      background: rgba(0, 200, 83, 0.14);
+      color: #4CFF8F;
+      border: 1px solid rgba(0, 200, 83, 0.45);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 20px;
     }
     .header-actions { display: flex; align-items: center; gap: 10px; }
     .btn-trial {
@@ -163,7 +177,6 @@
       transform: translateY(-50%) scale(1.06);
       box-shadow: 0 8px 30px rgba(255, 215, 0, 0.55);
     }
-    .right-directory-trigger i { font-size: 1.1rem; }
 
     /* ===== RIGHT SLIDE-OUT DRAWER (ALL PAGES) ===== */
     .drawer-backdrop {
@@ -244,9 +257,9 @@
 
     /* ===== HERO ===== */
     .hero {
-      padding: 65px 0 50px;
+      padding: 65px 0 55px;
       text-align: center;
-      background: radial-gradient(circle at top, rgba(255, 215, 0, 0.12), transparent 65%);
+      background: radial-gradient(circle at top, rgba(255, 215, 0, 0.13), transparent 68%);
       border-bottom: 1px solid var(--border);
     }
     .brand-pill {
@@ -263,7 +276,7 @@
       margin-bottom: 18px;
     }
     .hero h1 {
-      font-size: 2.3rem;
+      font-size: 2.25rem;
       font-weight: 800;
       margin-bottom: 16px;
       line-height: 1.25;
@@ -275,11 +288,23 @@
       color: transparent;
     }
     .hero p {
-      max-width: 780px;
-      margin: 0 auto 28px;
+      max-width: 820px;
+      margin: 0 auto 22px;
       color: var(--muted);
-      font-size: 1.02rem;
+      font-size: 1rem;
     }
+    .official-verification-box {
+      max-width: 820px;
+      margin: 0 auto 28px;
+      background: rgba(0, 200, 83, 0.08);
+      border: 1px solid rgba(0, 200, 83, 0.45);
+      border-radius: 14px;
+      padding: 14px 20px;
+      font-size: 0.9rem;
+      color: #DFFFE9;
+    }
+    .official-verification-box strong { color: #5CFF9D; }
+
     .hero-cta-row { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
     .btn-gold {
       background: linear-gradient(135deg, var(--gold), var(--gold-dark));
@@ -309,8 +334,8 @@
       gap: 8px;
     }
 
-    /* ===== BRAND OVERVIEW SECTIONS ===== */
-    .section { padding: 55px 0; border-bottom: 1px solid rgba(255, 215, 0, 0.12); }
+    /* ===== SECTIONS & GRIDS ===== */
+    .section { padding: 58px 0; border-bottom: 1px solid rgba(255, 215, 0, 0.12); }
     .section-title {
       font-size: 1.65rem;
       color: var(--gold);
@@ -320,14 +345,19 @@
     .section-subtitle {
       text-align: center;
       color: var(--muted);
-      max-width: 720px;
-      margin: 0 auto 35px;
-      font-size: 0.95rem;
+      max-width: 780px;
+      margin: 0 auto 36px;
+      font-size: 0.96rem;
     }
 
     .grid-3 {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 22px;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
       gap: 22px;
     }
     .card {
@@ -338,9 +368,31 @@
       transition: transform 0.25s, border-color 0.25s;
     }
     .card:hover { transform: translateY(-4px); border-color: var(--gold); }
-    .card i { font-size: 1.8rem; color: var(--gold); margin-bottom: 12px; display: block; }
-    .card h3 { color: var(--gold); font-size: 1.12rem; margin-bottom: 10px; }
-    .card p { color: var(--muted); font-size: 0.88rem; }
+    .card i.card-ico { font-size: 1.7rem; color: var(--gold); margin-bottom: 12px; display: block; }
+    .card h3 { color: var(--gold); font-size: 1.15rem; margin-bottom: 10px; }
+    .card p { color: var(--muted); font-size: 0.9rem; margin-bottom: 10px; }
+    .card ul { margin-left: 18px; color: #CCCCCC; font-size: 0.86rem; }
+    .card li { margin: 6px 0; }
+    .card-link {
+      display: inline-block;
+      margin-top: 10px;
+      color: var(--gold);
+      text-decoration: none;
+      font-size: 0.84rem;
+      font-weight: 700;
+    }
+    .card-link:hover { text-decoration: underline; }
+
+    /* ===== COMPLIANCE & BRAND IDENTITY BOX ===== */
+    .info-panel {
+      background: var(--surface-2);
+      border-left: 4px solid var(--gold);
+      border-radius: 14px;
+      padding: 24px 26px;
+      margin-top: 24px;
+    }
+    .info-panel h3 { color: var(--gold); font-size: 1.15rem; margin-bottom: 10px; }
+    .info-panel p { color: #CFCFCF; font-size: 0.92rem; margin-bottom: 10px; }
 
     /* ===== ON-PAGE DIRECTORY GRID ===== */
     .directory-box {
@@ -368,13 +420,24 @@
     }
     .dir-tags a:hover { background: var(--gold); color: #0A0A0A; }
 
+    /* ===== FAQ LIST ===== */
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 14px;
+    }
+    .faq-item h3 { color: var(--gold); font-size: 1.02rem; margin-bottom: 8px; }
+    .faq-item p { color: var(--muted); font-size: 0.9rem; }
+
     /* ===== FOOTER ===== */
     footer {
-      padding: 35px 0;
+      padding: 36px 0;
       text-align: center;
       background: #060606;
       color: #888;
-      font-size: 0.82rem;
+      font-size: 0.84rem;
     }
     footer a { color: var(--gold); text-decoration: none; }
 
@@ -398,7 +461,7 @@
     }
 
     @media (max-width: 768px) {
-      .hero h1 { font-size: 1.65rem; }
+      .hero h1 { font-size: 1.62rem; }
       .right-directory-trigger span { display: none; }
       .right-directory-trigger { padding: 14px; border-radius: 50%; right: 14px; }
     }
@@ -409,12 +472,15 @@
   <!-- ===== HEADER ===== -->
   <header>
     <div class="container nav">
-      <a href="/solara-iptv" class="brand-logo">Solara IPTV</a>
+      <div class="brand-logo-wrap">
+        <a href="/solara-iptv" class="brand-logo">Solara IPTV</a>
+        <span class="official-tag"><i class="fas fa-check-circle"></i> Official Brand Hub</span>
+      </div>
       <div class="header-actions">
         <button class="btn-dir-header" onclick="openPagesDrawer()" aria-label="Open all pages directory">
           <i class="fas fa-bars"></i> All Pages
         </button>
-        <button class="btn-trial" onclick="window.open('https://wa.me/212600160196?text=I%20want%20a%20free%20trial%20from%20Solara%20IPTV','_blank','noopener,noreferrer')">
+        <button class="btn-trial" onclick="window.open('https://wa.me/212600160196?text=I%20want%20a%20free%20trial%20from%20official%20Solara%20IPTV','_blank','noopener,noreferrer')">
           Free Trial
         </button>
       </div>
@@ -439,7 +505,7 @@
       <div class="drawer-group-title">Main Sections</div>
       <div class="drawer-links">
         <a href="/home"><span>🏠 Home</span><i class="fas fa-chevron-right"></i></a>
-        <a href="/solara-iptv"><span>⭐ Solara IPTV (Brand)</span><i class="fas fa-chevron-right"></i></a>
+        <a href="/solara-iptv"><span>⭐ Solara IPTV (Brand Hub)</span><i class="fas fa-chevron-right"></i></a>
         <a href="/movies"><span>🎬 Movies &amp; VOD</span><i class="fas fa-chevron-right"></i></a>
         <a href="/iptv-vod-movies-series-2027"><span>🍿 VOD Movies &amp; Series 2027</span><i class="fas fa-chevron-right"></i></a>
         <a href="/channels"><span>📺 Live Channels</span><i class="fas fa-chevron-right"></i></a>
@@ -500,17 +566,23 @@
   <!-- ===== HERO SECTION ===== -->
   <section class="hero">
     <div class="container">
-      <div class="brand-pill"><i class="fas fa-crown"></i> Official Brand Profile • SolaraTV Network</div>
-      <h1><span>Solara IPTV</span> — Next-Generation 4K Streaming Platform</h1>
+      <div class="brand-pill"><i class="fas fa-shield-alt"></i> Official Brand Hub • SolaraTV &amp; Solara IPTV</div>
+      <h1><span>Solara IPTV</span> — official SolaraTV Streaming IPTV Platform</h1>
       <p>
-        <strong>Solara IPTV</strong> is the official streaming brand of <strong>SolaraTV</strong>, built to deliver ultra-stable 4K live channels, on-demand movies and series, EPG guide integration, and multi-device compatibility across Europe, North America, Australia, and the Middle East.
+        Solara IPTV is the official streaming brand of SolaraTV, built to deliver ultra-stable 4K live channels, on-demand movies and series, EPG guide integration, and multi-device compatibility across Europe,CANADA  North America, Australia, and the Middle East.
       </p>
+
+      <div class="official-verification-box">
+        <i class="fas fa-check-circle"></i>
+        <strong>Official Brand Verification:</strong> <strong>SolaraTV</strong> and <strong>Solara IPTV</strong> operate officially through <strong>www.solaratv.tv</strong>. Always verify URLs in your browser address bar and review our <a href="/terms" style="color:#FFD700; text-decoration:underline;">Terms of Service</a> and <a href="/privacy" style="color:#FFD700; text-decoration:underline;">Privacy Policy</a> before subscribing.
+      </div>
+
       <div class="hero-cta-row">
-        <a href="https://wa.me/212600160196?text=I%20want%20to%20test%20Solara%20IPTV%20free%20trial" target="_blank" rel="noopener noreferrer" class="btn-gold">
+        <a href="https://wa.me/212600160196?text=I%20want%20to%20request%20a%20free%20trial%20from%20official%20Solara%20IPTV" target="_blank" rel="noopener noreferrer" class="btn-gold">
           <i class="fas fa-play"></i> Request Free Trial
         </a>
         <button class="btn-outline" onclick="openPagesDrawer()">
-          <i class="fas fa-compass"></i> Browse All Pages
+          <i class="fas fa-compass"></i> Open All Pages Menu
         </button>
       </div>
     </div>
@@ -519,25 +591,100 @@
   <!-- ===== BRAND PILLARS ===== -->
   <section class="section">
     <div class="container">
-      <h2 class="section-title">What Defines Solara IPTV?</h2>
-      <p class="section-subtitle">Engineered for speed, clarity, and straightforward setup across modern living-room and mobile screens.</p>
+      <h2 class="section-title">Why SolaraTV &amp; Solara IPTV?</h2>
+      <p class="section-subtitle">Designed around low-latency stream routing, clean electronic program guide (EPG) compatibility, and multi-screen convenience.</p>
 
       <div class="grid-3">
         <div class="card">
-          <i class="fas fa-server"></i>
-          <h3>Multi-Region Server Architecture</h3>
-          <p>Distributed high-capacity nodes across London, Frankfurt, Paris, New York, Toronto, Sydney, and GCC gateways reduce latency and prevent peak-hour congestion.</p>
+          <i class="fas fa-server card-ico"></i>
+          <h3>Distributed Edge &amp; Routing Nodes</h3>
+          <p>Solara IPTV routes video streams through regional edge infrastructure across Europe, North America, Australia, and the Middle East to minimize round-trip delay and maintain smooth playback.</p>
+          <ul>
+            <li>Adaptive bitrate delivery (4K UHD, FHD, HD)</li>
+            <li>Redundant routing paths during peak evening hours</li>
+            <li>Fast stream switching across compatible players</li>
+          </ul>
         </div>
+
         <div class="card">
-          <i class="fas fa-film"></i>
-          <h3>25,000+ Live Feeds &amp; 60,000+ VOD</h3>
-          <p>Structured categories covering live sports, international broadcasts, 4K feature films, complete series box sets, and family entertainment with daily updates.</p>
+          <i class="fas fa-photo-video card-ico"></i>
+          <h3>Organized Live &amp; On-Demand Catalogs</h3>
+          <p>SolaraTV structures live broadcasts and on-demand media into clear regional and topic groups so users can browse efficiently without clutter.</p>
+          <ul>
+            <li>25,000+ live stream channels &amp; regional feeds</li>
+            <li>60,000+ on-demand movies and series titles</li>
+            <li>Interactive EPG schedule compatibility</li>
+          </ul>
+          <a href="/iptv-vod-movies-series-2027" class="card-link">Explore VOD Movies &amp; Series 2027 →</a>
         </div>
+
         <div class="card">
-          <i class="fas fa-tv"></i>
-          <h3>Universal Player Compatibility</h3>
-          <p>Supports M3U playlists and Xtream Codes API on Smart TVs, Amazon Firestick, Android TV, Google TV, Apple TV, Windows, macOS, iOS, and Android.</p>
+          <i class="fas fa-laptop-house card-ico"></i>
+          <h3>Multi-Device &amp; Player Support</h3>
+          <p>Manage playlists cleanly using standard M3U and Xtream Codes credentials across living-room TVs, streaming sticks, set-top boxes, and mobile devices.</p>
+          <ul>
+            <li>Amazon Firestick, Android TV &amp; Google TV</li>
+            <li>Smart TVs, MAG/formuler-style boxes &amp; PCs</li>
+            <li>Popular players including IPTV Smarters &amp; TiviMate</li>
+          </ul>
+          <a href="/devices" class="card-link">View Supported Devices &amp; Guides →</a>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REGIONAL & COUNTRY COVERAGE (SEO) ===== -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Global Regional Coverage &amp; Country Guides</h2>
+      <p class="section-subtitle">SolaraTV and Solara IPTV provide tailored regional pages, local time-zone EPG alignment, and multilingual assistance across key international markets.</p>
+
+      <div class="grid-2">
+        <div class="card">
+          <i class="fas fa-flag-usa card-ico"></i>
+          <h3>United States &amp; Canada (North America)</h3>
+          <p>Optimized routing for viewers across New York, Los Angeles, Chicago, Dallas, Atlanta, Toronto, Vancouver, and Montreal, supporting both English and French-speaking households.</p>
+          <a href="/iptv-usa" class="card-link">USA IPTV Guide →</a> • <a href="/iptv-canada" class="card-link">Canada IPTV Guide →</a>
+        </div>
+
+        <div class="card">
+          <i class="fas fa-globe-europe card-ico"></i>
+          <h3>United Kingdom &amp; Continental Europe</h3>
+          <p>High-throughput connectivity serving the UK, Germany, France, Netherlands, Sweden, Ireland, and wider EU regions with low-latency European backbone routing and multi-language support.</p>
+          <a href="/uk-iptv" class="card-link">UK IPTV →</a> • <a href="/german-iptv" class="card-link">Germany IPTV →</a> • <a href="/nederland-best-iptv" class="card-link">Netherlands →</a> • <a href="/sweden-best-iptv" class="card-link">Sweden →</a>
+        </div>
+
+        <div class="card">
+          <i class="fas fa-globe-asia card-ico"></i>
+          <h3>Australia &amp; Asia-Pacific</h3>
+          <p>Regional connection paths engineered for Sydney, Melbourne, and surrounding cities, focusing on steady evening HD/4K delivery and simple setup on Smart TVs and streaming sticks.</p>
+          <a href="/iptv-australia" class="card-link">Australia IPTV Guide →</a>
+        </div>
+
+        <div class="card">
+          <i class="fas fa-mosque card-ico"></i>
+          <h3>Arab World &amp; GCC Countries</h3>
+          <p>Dedicated support and regional routing for the UAE, Saudi Arabia, Qatar, Kuwait, Oman, Bahrain, and Arab viewers worldwide, with Arabic and English customer assistance.</p>
+          <a href="/arab-best-iptv" class="card-link">Arab &amp; GCC IPTV Guide →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LEGAL & RESPONSIBLE USE ===== -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Brand Transparency &amp; Responsible Usage</h2>
+      <p class="section-subtitle">Clear platform guidelines for subscribers, resellers, and visitors to SolaraTV and Solara IPTV.</p>
+
+      <div class="info-panel">
+        <h3>Official Domain &amp; Terms Compliance</h3>
+        <p>
+          <strong>SolaraTV</strong> and <strong>Solara IPTV</strong> publish official service information, subscription tiers, and setup documentation exclusively under <strong>solaratv.tv</strong>. Users and reseller partners are expected to comply with applicable local laws, copyright regulations, and our published <a href="/terms" style="color:var(--gold); text-decoration:underline;">Terms of Service</a> and <a href="/refund" style="color:var(--gold); text-decoration:underline;">Refund Policy</a> in their respective jurisdictions.
+        </p>
+        <p style="margin-bottom:0;">
+          For account inquiries, technical troubleshooting, or reporting unofficial domains using the Solara name, reach our support team via <a href="/contact-support" style="color:var(--gold); text-decoration:underline;">Contact Support</a> or WhatsApp.
+        </p>
       </div>
     </div>
   </section>
@@ -545,34 +692,68 @@
   <!-- ===== QUICK ON-PAGE DIRECTORY ===== -->
   <section class="section">
     <div class="container">
-      <h2 class="section-title">Complete Solara IPTV Site Directory</h2>
-      <p class="section-subtitle">Click the floating icon on the right at any time, or jump directly to any section below.</p>
+      <h2 class="section-title">Complete Solara IPTV &amp; SolaraTV Page Directory</h2>
+      <p class="section-subtitle">Use the floating icon on the right anytime to slide out the full navigation drawer, or click any page link below.</p>
 
       <div class="directory-box">
-        <h3 style="color: var(--gold); margin-bottom: 8px; font-size: 1.05rem;">Quick Navigation</h3>
+        <h3 style="color: var(--gold); margin-bottom: 8px; font-size: 1.05rem;">All Platform Pages</h3>
         <div class="dir-tags">
           <a href="/home">Home</a>
+          <a href="/solara-iptv">Solara IPTV Brand Hub</a>
           <a href="/movies">Movies</a>
           <a href="/iptv-vod-movies-series-2027">VOD Movies &amp; Series 2027</a>
           <a href="/channels">Channels</a>
           <a href="/pricing">Pricing</a>
           <a href="/offers">Offers</a>
           <a href="/reseller">Reseller</a>
+          <a href="/iptv4cheap">IPTV4Cheap</a>
           <a href="/uk-iptv">UK IPTV</a>
           <a href="/iptv-usa">USA IPTV</a>
           <a href="/iptv-canada">Canada IPTV</a>
           <a href="/iptv-australia">Australia IPTV</a>
           <a href="/german-iptv">Germany IPTV</a>
           <a href="/arab-best-iptv">Arab &amp; GCC IPTV</a>
-          <a href="/firestick-iptv-best">Firestick Guide</a>
-          <a href="/setup-iptv-smart-tv">Smart TV Setup</a>
+          <a href="/ireland-best-iptv">Ireland IPTV</a>
+          <a href="/nederland-best-iptv">Netherlands IPTV</a>
+          <a href="/sweden-best-iptv">Sweden IPTV</a>
+          <a href="/firestick-iptv-best">Best IPTV Firestick</a>
+          <a href="/setup-iptv-firestick">Setup Firestick</a>
+          <a href="/setup-iptv-smart-tv">Setup Smart TV</a>
+          <a href="/iptv-for-samsung-smart-tv">Samsung Smart TV</a>
+          <a href="/iptv-for-android-tv-guide">Android TV Guide</a>
+          <a href="/iptv-google-tv-guide">Google TV Guide</a>
           <a href="/iptv-smarters-pro-guide">Smarters Pro Guide</a>
           <a href="/tivimate-vs-iptv-smarters">TiviMate vs Smarters</a>
+          <a href="/iptv-buffering-fix">Buffering Fix Guide</a>
           <a href="/devices">Devices</a>
+          <a href="/getting-started">Getting Started</a>
           <a href="/blog">Blog</a>
           <a href="/faq">FAQ</a>
           <a href="/contact-support">Contact Support</a>
+          <a href="/about">About</a>
+          <a href="/terms">Terms</a>
+          <a href="/privacy">Privacy</a>
+          <a href="/refund">Refund</a>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SHORT FAQ ===== -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Quick Answers About Solara IPTV &amp; SolaraTV</h2>
+      <div class="faq-item">
+        <h3>Is /solara-iptv an official page of SolaraTV?</h3>
+        <p>Yes. <strong>https://www.solaratv.tv/solara-iptv</strong> is an official brand and directory page under the <strong>SolaraTV</strong> domain, created to provide a clear overview of <strong>Solara IPTV</strong>, regional coverage, and links to all platform guides.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Which regions and devices are covered in the guides?</h3>
+        <p>Our documentation covers regional considerations for the UK, Europe, USA, Canada, Australia, and GCC/Arab regions, along with setup guides for Firestick, Android TV, Google TV, Smart TVs, and popular IPTV player apps.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How can I test the service or ask a setup question?</h3>
+        <p>You can visit our <a href="/pricing" style="color:var(--gold);">Pricing</a> and <a href="/faq" style="color:var(--gold);">FAQ</a> pages, or contact support directly via WhatsApp or the <a href="/contact-support" style="color:var(--gold);">Contact Support</a> page to request a trial or setup assistance.</p>
       </div>
     </div>
   </section>
@@ -580,14 +761,16 @@
   <!-- ===== FOOTER ===== -->
   <footer>
     <div class="container">
-      <p style="margin-bottom: 8px;">© 2027 <strong>Solara IPTV</strong> (SolaraTV) — Official Brand &amp; Platform Directory</p>
+      <p style="margin-bottom: 8px;">© 2027 <strong>Solara IPTV</strong> &amp; <strong>SolaraTV</strong> (www.solaratv.tv/solara-iptv) — Official Brand &amp; Coverage Hub</p>
       <p>
         <a href="/home">Home</a> •
+        <a href="/solara-iptv">Solara IPTV</a> •
         <a href="/pricing">Pricing</a> •
         <a href="/faq">FAQ</a> •
         <a href="/contact-support">Contact</a> •
         <a href="/terms">Terms</a> •
-        <a href="/privacy">Privacy</a>
+        <a href="/privacy">Privacy</a> •
+        <a href="/refund">Refund</a>
       </p>
     </div>
   </footer>

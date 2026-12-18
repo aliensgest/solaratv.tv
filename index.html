@@ -304,7 +304,7 @@
     .slider-info { display: none; }
 
     /* ===== CHANNEL LOGOS ===== */
-    .channel-logos-home-section { padding: 40px 0; background: linear-gradient(135deg, #0A0A0A, #0D0D0D); border-radius: 22px; margin: 25px 0 35px; overflow: hidden; border: 1px solid rgba(255,215,0,0.16); }
+    .channel-logos-home-section { padding: 40px 0 32px; background: linear-gradient(135deg, #0A0A0A, #0D0D0D); border-radius: 22px; margin: 25px 0 35px; overflow: hidden; border: 1px solid rgba(255,215,0,0.16); }
     .channel-seo-header {
       position: relative;
       text-align: center;
@@ -335,6 +335,242 @@
     .channel-logo-home-item img { width: 100%; height: 100%; object-fit: contain; filter: brightness(0.85); transition: filter 0.3s; }
     .channel-logo-home-item:hover { transform: translateY(-4px) scale(1.05); border-color: var(--accent-gold); box-shadow: 0 0 25px rgba(255,215,0,0.18); }
     .channel-logo-home-item:hover img { filter: brightness(1.2); }
+
+    /* ===== REGION DRAG / SWIPE LARGE BANNERS (DIRECTLY UNDER CHANNEL LOGOS) ===== */
+    .region-edition-heading {
+      margin: 28px auto 12px;
+      text-align: center;
+      max-width: 780px;
+      padding: 0 12px;
+    }
+    .region-edition-heading .edition-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 18px;
+      border-radius: 999px;
+      background: rgba(255, 215, 0, 0.14);
+      border: 1px solid rgba(255, 215, 0, 0.55);
+      color: var(--accent-gold);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    .region-edition-heading h2 {
+      font-size: 1.5rem;
+      color: #FFFFFF;
+      font-weight: 800;
+    }
+    .region-edition-heading p {
+      color: #bdbdc4;
+      font-size: 0.88rem;
+      margin-top: 6px;
+    }
+
+    .region-quick-links {
+      position: relative;
+      overflow-x: auto;
+      overflow-y: hidden;
+      width: 100%;
+      margin: 14px 0 8px;
+      padding: 20px 22px 26px;
+      cursor: grab;
+      user-select: none;
+      -webkit-overflow-scrolling: touch;
+      scroll-behavior: auto;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(255, 215, 0, 0.65) rgba(255, 255, 255, 0.06);
+      -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 3%, #000 97%, transparent 100%);
+      mask-image: linear-gradient(90deg, transparent 0%, #000 3%, #000 97%, transparent 100%);
+    }
+    .region-quick-links.dragging {
+      cursor: grabbing;
+      scroll-snap-type: none;
+    }
+    .region-quick-links::-webkit-scrollbar {
+      height: 7px;
+    }
+    .region-quick-links::-webkit-scrollbar-track {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 999px;
+    }
+    .region-quick-links::-webkit-scrollbar-thumb {
+      background: linear-gradient(90deg, #B8860B, var(--accent-gold));
+      border-radius: 999px;
+    }
+    .region-marquee-track {
+      display: flex;
+      align-items: stretch;
+      gap: 30px;
+      width: max-content;
+    }
+
+    /* Upgraded Pro Double-Border Gold Frame */
+    .region-card-link {
+      flex-shrink: 0;
+      position: relative;
+      width: min(720px, 90vw);
+      min-height: 340px;
+      background:
+        linear-gradient(155deg, rgba(32, 30, 38, 0.98), rgba(9, 9, 12, 0.99)) padding-box,
+        linear-gradient(135deg, #FFF099, #FFD700 38%, #8F6500 72%, #FFE57F) border-box;
+      border: 2.5px solid transparent;
+      border-radius: 26px;
+      padding: 36px 40px;
+      text-align: left;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, filter 0.35s ease;
+      cursor: pointer;
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+      box-shadow:
+        0 18px 44px rgba(0, 0, 0, 0.75),
+        0 0 0 1px rgba(255, 215, 0, 0.16) inset,
+        0 0 28px rgba(255, 215, 0, 0.12);
+      overflow: hidden;
+      -webkit-user-drag: none;
+    }
+    .region-card-link::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 12%;
+      right: 12%;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, rgba(255, 243, 176, 0.95), transparent);
+      pointer-events: none;
+      z-index: 2;
+    }
+    .region-card-link::after {
+      content: "";
+      position: absolute;
+      inset: 8px;
+      border-radius: 20px;
+      border: 1px solid rgba(255, 215, 0, 0.2);
+      background: radial-gradient(circle at 88% 12%, rgba(255, 215, 0, 0.18), transparent 58%);
+      pointer-events: none;
+      z-index: 0;
+    }
+    .region-card-link:hover {
+      transform: translateY(-7px) scale(1.015);
+      box-shadow:
+        0 24px 56px rgba(0, 0, 0, 0.88),
+        0 0 0 1px rgba(255, 232, 133, 0.35) inset,
+        0 0 38px rgba(255, 215, 0, 0.28);
+    }
+    .region-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Monumental Flag Showcase */
+    .region-card-link .flag-icon {
+      min-width: 156px;
+      height: 112px;
+      padding: 0 24px;
+      border-radius: 24px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background:
+        radial-gradient(circle at 30% 25%, rgba(255, 240, 153, 0.28), rgba(16, 16, 22, 0.92) 72%),
+        linear-gradient(145deg, rgba(255, 215, 0, 0.24), rgba(184, 134, 11, 0.08));
+      border: 2px solid rgba(255, 215, 0, 0.82);
+      box-shadow:
+        0 0 30px rgba(255, 215, 0, 0.28),
+        0 10px 24px rgba(0, 0, 0, 0.65),
+        inset 0 1px 4px rgba(255, 255, 255, 0.3);
+      font-size: 4.5rem;
+      line-height: 1;
+      letter-spacing: 2px;
+      flex-shrink: 0;
+      transition: transform 0.32s ease, border-color 0.32s ease, box-shadow 0.32s ease;
+    }
+    .region-card-link .flag-icon.gcc-flags {
+      min-width: 250px;
+      font-size: 2.35rem;
+      letter-spacing: 5px;
+      padding: 0 20px;
+    }
+    .region-card-link:hover .flag-icon {
+      transform: scale(1.07) rotate(-2deg);
+      border-color: #FFF099;
+      box-shadow: 0 0 40px rgba(255, 215, 0, 0.48), 0 12px 28px rgba(0, 0, 0, 0.72);
+    }
+    .region-card-link .region-tag {
+      padding: 9px 18px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, rgba(255, 215, 0, 0.2), rgba(184, 134, 11, 0.14));
+      border: 1.5px solid rgba(255, 215, 0, 0.65);
+      color: #FFE66D;
+      font-size: 0.84rem;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      white-space: nowrap;
+      box-shadow: 0 0 18px rgba(255, 215, 0, 0.14);
+    }
+    .region-card-link .region-info {
+      text-align: left;
+      position: relative;
+      z-index: 1;
+    }
+    .region-card-link .region-info h3 {
+      background: linear-gradient(135deg, #FFF3B0, var(--accent-gold), #FFA500);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      font-size: 1.88rem;
+      font-weight: 900;
+      margin-bottom: 8px;
+      line-height: 1.2;
+    }
+    .region-card-link .region-info p {
+      color: #dcdce3;
+      font-size: 1.04rem;
+      line-height: 1.62;
+    }
+    .region-card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      position: relative;
+      z-index: 1;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255, 215, 0, 0.28);
+    }
+    .region-card-cta {
+      color: var(--accent-gold);
+      font-size: 0.98rem;
+      font-weight: 800;
+      letter-spacing: 0.2px;
+    }
+    .region-card-link i.fa-arrow-right {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #FFF099, var(--accent-gold), #FFA500);
+      color: #0A0A0A;
+      font-size: 1.05rem;
+      flex-shrink: 0;
+      box-shadow: 0 0 18px rgba(255, 215, 0, 0.3);
+      transition: transform 0.28s ease, box-shadow 0.28s ease;
+    }
+    .region-card-link:hover i.fa-arrow-right {
+      transform: translateX(6px);
+      box-shadow: 0 0 24px rgba(255, 215, 0, 0.58);
+    }
 
     /* ===== MIDDLE SECTION (WIDER ELEGANT SEO CARDS WITH PRICING) ===== */
     .middle-seo-section {
@@ -453,130 +689,6 @@
       box-shadow: 0 7px 18px rgba(255, 215, 0, 0.3);
     }
 
-    /* ===== REGION MOVING ROUNDED MARQUEE (ENHANCED) ===== */
-    .region-quick-links {
-      position: relative;
-      overflow: hidden;
-      width: 100%;
-      margin: 34px 0 24px;
-      padding: 16px 0;
-      -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 5%, #000 95%, transparent 100%);
-      mask-image: linear-gradient(90deg, transparent 0%, #000 5%, #000 95%, transparent 100%);
-    }
-    .region-marquee-track {
-      display: flex;
-      align-items: center;
-      gap: 22px;
-      width: max-content;
-      animation: scrollRegions 42s linear infinite;
-    }
-    .region-marquee-track:hover {
-      animation-play-state: paused;
-    }
-    @keyframes scrollRegions {
-      0% { transform: translateX(0); }
-      100% { transform: translateX(-50%); }
-    }
-    .region-card-link {
-      flex-shrink: 0;
-      position: relative;
-      background: linear-gradient(145deg, rgba(28, 28, 35, 0.96), rgba(11, 11, 14, 0.98));
-      border-radius: 999px;
-      padding: 12px 22px 12px 14px;
-      text-align: center;
-      border: 1.5px solid rgba(255, 215, 0, 0.35);
-      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.32s ease, box-shadow 0.32s ease, background 0.32s ease;
-      cursor: pointer;
-      text-decoration: none;
-      display: inline-flex;
-      align-items: center;
-      gap: 14px;
-      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.08);
-      overflow: hidden;
-    }
-    .region-card-link::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      border-radius: 999px;
-      background: linear-gradient(120deg, rgba(255, 215, 0, 0.14), transparent 55%, rgba(255, 165, 0, 0.08));
-      opacity: 0.7;
-      pointer-events: none;
-      transition: opacity 0.32s ease;
-    }
-    .region-card-link:hover {
-      transform: translateY(-5px) scale(1.03);
-      border-color: var(--accent-gold);
-      background: linear-gradient(145deg, rgba(38, 36, 46, 0.98), rgba(14, 14, 18, 1));
-      box-shadow: 0 16px 34px rgba(0, 0, 0, 0.78), 0 0 24px rgba(255, 215, 0, 0.28);
-    }
-    .region-card-link:hover::before {
-      opacity: 1;
-    }
-    .region-card-link .flag-icon {
-      width: 52px;
-      height: 52px;
-      border-radius: 50%;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      background: radial-gradient(circle at 30% 30%, rgba(255, 215, 0, 0.24), rgba(255, 165, 0, 0.06));
-      border: 1.5px solid rgba(255, 215, 0, 0.55);
-      box-shadow: 0 0 14px rgba(255, 215, 0, 0.16), inset 0 1px 3px rgba(255, 255, 255, 0.2);
-      font-size: 1.35rem;
-      flex-shrink: 0;
-      overflow: hidden;
-      transition: transform 0.32s ease, border-color 0.32s ease, box-shadow 0.32s ease;
-    }
-    .region-card-link:hover .flag-icon {
-      transform: scale(1.08) rotate(-4deg);
-      border-color: var(--accent-gold);
-      box-shadow: 0 0 18px rgba(255, 215, 0, 0.38);
-    }
-    .region-card-link .region-info {
-      text-align: left;
-      position: relative;
-      z-index: 1;
-    }
-    .region-card-link .region-info h3 {
-      background: linear-gradient(135deg, #FFE66D, var(--accent-gold), #FFA500);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-      font-size: 0.98rem;
-      font-weight: 700;
-      margin-bottom: 2px;
-      white-space: nowrap;
-      letter-spacing: 0.2px;
-    }
-    .region-card-link .region-info p {
-      color: #c2c2c8;
-      font-size: 0.72rem;
-      white-space: nowrap;
-    }
-    .region-card-link i.fa-arrow-right {
-      width: 32px;
-      height: 32px;
-      border-radius: 50%;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      background: rgba(255, 215, 0, 0.12);
-      border: 1px solid rgba(255, 215, 0, 0.32);
-      color: var(--accent-gold);
-      font-size: 0.85rem;
-      flex-shrink: 0;
-      position: relative;
-      z-index: 1;
-      transition: transform 0.28s ease, background 0.28s ease, color 0.28s ease, border-color 0.28s ease;
-    }
-    .region-card-link:hover i.fa-arrow-right {
-      transform: translateX(4px);
-      background: linear-gradient(135deg, var(--accent-gold), #FFA500);
-      border-color: var(--accent-gold);
-      color: #0A0A0A;
-    }
-
     /* ===== DEVICE GUIDE ===== */
     .device-guide-section { margin: 40px 0; text-align: center; }
     .device-guide-card { background: linear-gradient(145deg, #16161b, #0c0c0f); border-radius: 24px; padding: 34px 36px; text-align: center; border: 1.5px solid rgba(255,215,0,0.38); box-shadow: 0 14px 34px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 215, 0, 0.14); transition: all 0.3s; display: inline-block; width: 100%; max-width: 640px; }
@@ -662,11 +774,13 @@
       .hamburger { display: flex; }
       .region-seo-grid { grid-template-columns: 1fr; }
       .container { padding: 0 15px; }
-      .region-card-link { padding: 10px 16px 10px 10px; gap: 10px; }
-      .region-card-link .flag-icon { width: 42px; height: 42px; font-size: 1.1rem; }
-      .region-card-link .region-info h3 { font-size: 0.86rem; }
-      .region-card-link .region-info p { font-size: 0.65rem; }
-      .region-card-link i.fa-arrow-right { width: 26px; height: 26px; font-size: 0.75rem; }
+      .region-quick-links { padding: 14px 12px 18px; }
+      .region-card-link { min-height: 295px; padding: 24px 22px; gap: 18px; border-radius: 22px; }
+      .region-card-link .flag-icon { min-width: 118px; height: 86px; font-size: 3.1rem; border-radius: 18px; }
+      .region-card-link .flag-icon.gcc-flags { min-width: 170px; font-size: 1.65rem; letter-spacing: 2px; }
+      .region-card-link .region-info h3 { font-size: 1.35rem; }
+      .region-card-link .region-info p { font-size: 0.9rem; }
+      .region-card-link i.fa-arrow-right { width: 40px; height: 40px; font-size: 0.95rem; }
       .section-title { font-size: 1.2rem; }
       .official-info .info-wrap { flex-direction: column; gap: 12px; }
       .social-float a { width: 46px; height: 46px; }
@@ -810,7 +924,7 @@
   </div>
 </section>
 
-<!-- ===== CHANNEL LOGOS ===== -->
+<!-- ===== CHANNEL LOGOS + DRAGGABLE COUNTRY BANNERS DIRECTLY BELOW ===== -->
 <div class="container">
   <div class="channel-logos-home-section">
     
@@ -898,13 +1012,155 @@
         <img src="https://i.ibb.co/0RQzRK8P/images-6.jpg" alt="SolaraTV - Channel logo" width="100" height="60" loading="lazy">
       </div>
     </div>
+
+    <!-- ===== DRAG / SWIPE COUNTRY BANNERS DIRECTLY UNDER CHANNEL LOGOS ===== -->
+    <div class="region-edition-heading">
+      <div class="edition-pill"><i class="fas fa-hand-pointer"></i> Drag Left or Right to Browse</div>
+      <h2>Country-Specific Best IPTV Showcases</h2>
+      <p>Slide by hand or mouse to jump straight to your country's IPTV edition.</p>
+    </div>
+
+    <div class="region-quick-links" id="regionDragScroller" aria-label="Draggable country IPTV editions">
+      <div class="region-marquee-track">
+        <a href="/uk-best-iptv" class="region-card-link">
+          <div class="region-card-top">
+            <span class="flag-icon">🇬🇧</span>
+            <span class="region-tag">UK EDITION 2027</span>
+          </div>
+          <div class="region-info"><h3>Best UK IPTV</h3><p>Premier League, Sky Sports, BBC, ITV in 4K Ultra HD</p></div>
+          <div class="region-card-footer"><span class="region-card-cta">Explore UK Package</span><i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="/australia-best-iptv" class="region-card-link">
+          <div class="region-card-top">
+            <span class="flag-icon">🇦🇺</span>
+            <span class="region-tag">AU EDITION 2027</span>
+          </div>
+          <div class="region-info"><h3>Best Australia IPTV</h3><p>AFL, NRL, Cricket, Kayo Sports with Sydney &amp; Melbourne servers</p></div>
+          <div class="region-card-footer"><span class="region-card-cta">Explore Australia Package</span><i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="/usa-best-iptv" class="region-card-link">
+          <div class="region-card-top">
+            <span class="flag-icon">🇺🇸</span>
+            <span class="region-tag">US EDITION 2027</span>
+          </div>
+          <div class="region-info"><h3>Best USA IPTV</h3><p>NFL, NBA, MLB, NHL, ESPN &amp; local networks without blackouts</p></div>
+          <div class="region-card-footer"><span class="region-card-cta">Explore USA Package</span><i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="/germany-best-iptv" class="region-card-link">
+          <div class="region-card-top">
+            <span class="flag-icon">🇩🇪</span>
+            <span class="region-tag">DE EDITION 2027</span>
+          </div>
+          <div class="region-info"><h3>Best Germany IPTV</h3><p>Bundesliga, DFB-Pokal, DAZN, Sky Sport with Frankfurt hubs</p></div>
+          <div class="region-card-footer"><span class="region-card-cta">Explore Germany Package</span><i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="/sweden-best-iptv" class="region-card-link">
+          <div class="region-card-top">
+            <span class="flag-icon">🇸🇪</span>
+            <span class="region-tag">SE EDITION 2027</span>
+          </div>
+          <div class="region-info"><h3>Best Sweden IPTV</h3><p>Allsvenskan, Svenska Cupen, Viaplay, TV4, SVT</p></div>
+          <div class="region-card-footer"><span class="region-card-cta">Explore Sweden Package</span><i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="/canada-best-iptv" class="region-card-link">
+          <div class="region-card-top">
+            <span class="flag-icon">🇨🇦</span>
+            <span class="region-tag">CA EDITION 2027</span>
+          </div>
+          <div class="region-info"><h3>Best Canada IPTV</h3><p>NHL, CFL, Raptors, Blue Jays, TSN &amp; Sportsnet</p></div>
+          <div class="region-card-footer"><span class="region-card-cta">Explore Canada Package</span><i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="/arab-best-iptv" class="region-card-link">
+          <div class="region-card-top">
+            <span class="flag-icon gcc-flags">🇸🇦 🇦🇪 🇶🇦 🇰🇼 🇴🇲 🇧🇭</span>
+            <span class="region-tag">GCC EDITION 2027</span>
+          </div>
+          <div class="region-info"><h3>Best Arab &amp; GCC IPTV</h3><p>beIN SPORTS 4K, MBC, OSN, Rotana, Saudi Pro League</p></div>
+          <div class="region-card-footer"><span class="region-card-cta">Explore GCC Package</span><i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="/nederland-best-iptv" class="region-card-link">
+          <div class="region-card-top">
+            <span class="flag-icon">🇳🇱</span>
+            <span class="region-tag">NL EDITION 2027</span>
+          </div>
+          <div class="region-info"><h3>Best Netherlands IPTV</h3><p>Eredivisie, ESPN, Ziggo Sport, KNVB Beker</p></div>
+          <div class="region-card-footer"><span class="region-card-cta">Explore Netherlands Package</span><i class="fas fa-arrow-right"></i></div>
+        </a>
+
+        <!-- Duplicate set for seamless continuous loop -->
+        <a href="/uk-best-iptv" class="region-card-link" aria-hidden="true">
+          <div class="region-card-top">
+            <span class="flag-icon">🇬🇧</span>
+            <span class="region-tag">UK EDITION 2027</span>
+          </div>
+          <div class="region-info"><h3>Best UK IPTV</h3><p>Premier League, Sky Sports, BBC, ITV in 4K Ultra HD</p></div>
+          <div class="region-card-footer"><span class="region-card-cta">Explore UK Package</span><i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="/australia-best-iptv" class="region-card-link" aria-hidden="true">
+          <div class="region-card-top">
+            <span class="flag-icon">🇦🇺</span>
+            <span class="region-tag">AU EDITION 2027</span>
+          </div>
+          <div class="region-info"><h3>Best Australia IPTV</h3><p>AFL, NRL, Cricket, Kayo Sports with Sydney &amp; Melbourne servers</p></div>
+          <div class="region-card-footer"><span class="region-card-cta">Explore Australia Package</span><i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="/usa-best-iptv" class="region-card-link" aria-hidden="true">
+          <div class="region-card-top">
+            <span class="flag-icon">🇺🇸</span>
+            <span class="region-tag">US EDITION 2027</span>
+          </div>
+          <div class="region-info"><h3>Best USA IPTV</h3><p>NFL, NBA, MLB, NHL, ESPN &amp; local networks without blackouts</p></div>
+          <div class="region-card-footer"><span class="region-card-cta">Explore USA Package</span><i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="/germany-best-iptv" class="region-card-link" aria-hidden="true">
+          <div class="region-card-top">
+            <span class="flag-icon">🇩🇪</span>
+            <span class="region-tag">DE EDITION 2027</span>
+          </div>
+          <div class="region-info"><h3>Best Germany IPTV</h3><p>Bundesliga, DFB-Pokal, DAZN, Sky Sport with Frankfurt hubs</p></div>
+          <div class="region-card-footer"><span class="region-card-cta">Explore Germany Package</span><i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="/sweden-best-iptv" class="region-card-link" aria-hidden="true">
+          <div class="region-card-top">
+            <span class="flag-icon">🇸🇪</span>
+            <span class="region-tag">SE EDITION 2027</span>
+          </div>
+          <div class="region-info"><h3>Best Sweden IPTV</h3><p>Allsvenskan, Svenska Cupen, Viaplay, TV4, SVT</p></div>
+          <div class="region-card-footer"><span class="region-card-cta">Explore Sweden Package</span><i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="/canada-best-iptv" class="region-card-link" aria-hidden="true">
+          <div class="region-card-top">
+            <span class="flag-icon">🇨🇦</span>
+            <span class="region-tag">CA EDITION 2027</span>
+          </div>
+          <div class="region-info"><h3>Best Canada IPTV</h3><p>NHL, CFL, Raptors, Blue Jays, TSN &amp; Sportsnet</p></div>
+          <div class="region-card-footer"><span class="region-card-cta">Explore Canada Package</span><i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="/arab-best-iptv" class="region-card-link" aria-hidden="true">
+          <div class="region-card-top">
+            <span class="flag-icon gcc-flags">🇸🇦 🇦🇪 🇶🇦 🇰🇼 🇴🇲 🇧🇭</span>
+            <span class="region-tag">GCC EDITION 2027</span>
+          </div>
+          <div class="region-info"><h3>Best Arab &amp; GCC IPTV</h3><p>beIN SPORTS 4K, MBC, OSN, Rotana, Saudi Pro League</p></div>
+          <div class="region-card-footer"><span class="region-card-cta">Explore GCC Package</span><i class="fas fa-arrow-right"></i></div>
+        </a>
+        <a href="/nederland-best-iptv" class="region-card-link" aria-hidden="true">
+          <div class="region-card-top">
+            <span class="flag-icon">🇳🇱</span>
+            <span class="region-tag">NL EDITION 2027</span>
+          </div>
+          <div class="region-info"><h3>Best Netherlands IPTV</h3><p>Eredivisie, ESPN, Ziggo Sport, KNVB Beker</p></div>
+          <div class="region-card-footer"><span class="region-card-cta">Explore Netherlands Package</span><i class="fas fa-arrow-right"></i></div>
+        </a>
+      </div>
+    </div>
   </div>
 </div>
 
-<!-- ===== NEW MIDDLE SECTION (SEO CARDS WITH PRICING) ===== -->
-<section class="middle-seo-section">
+<!-- ===== NEW MIDDLE SECTION (SEO CARDS WITH PRICING - 2027 EDITION) ===== -->
+<section class="middle-seo-section" id="edition-2027">
   <div class="container">
-    <h2 class="section-title" style="color:#FFD700; text-align:center;">Explore SolaraTV Premium Services & Pricing</h2>
+    <h2 class="section-title" style="color:#FFD700; text-align:center;">Explore SolaraTV Premium Services & Pricing — 2027 Edition</h2>
     <p class="section-desc" style="text-align:center; margin-bottom:30px; color:#ccc;">Discover the best IPTV solutions tailored for your needs. From movies and live channels to reseller programs and device setups, find everything you need to start streaming in 4K.</p>
     
     <div class="seo-cards-grid">
@@ -1021,101 +1277,12 @@
   </div>
 </section>
 
-<!-- ===== REGION MOVING ROUNDED MARQUEE ===== -->
 <div class="container">
-  <div class="region-quick-links">
-    <div class="region-marquee-track">
-      <a href="/uk-best-iptv" class="region-card-link">
-        <span class="flag-icon">🇬🇧</span>
-        <div class="region-info"><h3>Best UK IPTV</h3><p>Premier League, Sky Sports, BBC, ITV</p></div>
-        <i class="fas fa-arrow-right"></i>
-      </a>
-      <a href="/australia-best-iptv" class="region-card-link">
-        <span class="flag-icon">🇦🇺</span>
-        <div class="region-info"><h3>Best Australia IPTV</h3><p>AFL, NRL, Cricket, Kayo Sports</p></div>
-        <i class="fas fa-arrow-right"></i>
-      </a>
-      <a href="/usa-best-iptv" class="region-card-link">
-        <span class="flag-icon">🇺🇸</span>
-        <div class="region-info"><h3>Best USA IPTV</h3><p>NFL, NBA, MLB, NHL, ESPN</p></div>
-        <i class="fas fa-arrow-right"></i>
-      </a>
-      <a href="/germany-best-iptv" class="region-card-link">
-        <span class="flag-icon">🇩🇪</span>
-        <div class="region-info"><h3>Best Germany IPTV</h3><p>Bundesliga, DFB-Pokal, DAZN, Sky Sport</p></div>
-        <i class="fas fa-arrow-right"></i>
-      </a>
-      <a href="/sweden-best-iptv" class="region-card-link">
-        <span class="flag-icon">🇸🇪</span>
-        <div class="region-info"><h3>Best Sweden IPTV</h3><p>Allsvenskan, Svenska Cupen, Viaplay, TV4, SVT</p></div>
-        <i class="fas fa-arrow-right"></i>
-      </a>
-      <a href="/canada-best-iptv" class="region-card-link">
-        <span class="flag-icon">🇨🇦</span>
-        <div class="region-info"><h3>Best Canada IPTV</h3><p>NHL, CFL, Raptors, Blue Jays, TSN</p></div>
-        <i class="fas fa-arrow-right"></i>
-      </a>
-      <a href="/arab-best-iptv" class="region-card-link">
-        <span class="flag-icon">🇸🇦🇦🇪🇶🇦🇰🇼🇴🇲🇧🇭</span>
-        <div class="region-info"><h3>Best Arab & GCC IPTV</h3><p>beIN SPORTS 4K, MBC, OSN, Rotana, Saudi League</p></div>
-        <i class="fas fa-arrow-right"></i>
-      </a>
-      <a href="/nederland-best-iptv" class="region-card-link">
-        <span class="flag-icon">🇳🇱</span>
-        <div class="region-info"><h3>Best Netherlands IPTV</h3><p>Eredivisie, ESPN, Ziggo Sport, KNVB Beker</p></div>
-        <i class="fas fa-arrow-right"></i>
-      </a>
-
-      <!-- Duplicate set for seamless continuous loop -->
-      <a href="/uk-best-iptv" class="region-card-link">
-        <span class="flag-icon">🇬🇧</span>
-        <div class="region-info"><h3>Best UK IPTV</h3><p>Premier League, Sky Sports, BBC, ITV</p></div>
-        <i class="fas fa-arrow-right"></i>
-      </a>
-      <a href="/australia-best-iptv" class="region-card-link">
-        <span class="flag-icon">🇦🇺</span>
-        <div class="region-info"><h3>Best Australia IPTV</h3><p>AFL, NRL, Cricket, Kayo Sports</p></div>
-        <i class="fas fa-arrow-right"></i>
-      </a>
-      <a href="/usa-best-iptv" class="region-card-link">
-        <span class="flag-icon">🇺🇸</span>
-        <div class="region-info"><h3>Best USA IPTV</h3><p>NFL, NBA, MLB, NHL, ESPN</p></div>
-        <i class="fas fa-arrow-right"></i>
-      </a>
-      <a href="/germany-best-iptv" class="region-card-link">
-        <span class="flag-icon">🇩🇪</span>
-        <div class="region-info"><h3>Best Germany IPTV</h3><p>Bundesliga, DFB-Pokal, DAZN, Sky Sport</p></div>
-        <i class="fas fa-arrow-right"></i>
-      </a>
-      <a href="/sweden-best-iptv" class="region-card-link">
-        <span class="flag-icon">🇸🇪</span>
-        <div class="region-info"><h3>Best Sweden IPTV</h3><p>Allsvenskan, Svenska Cupen, Viaplay, TV4, SVT</p></div>
-        <i class="fas fa-arrow-right"></i>
-      </a>
-      <a href="/canada-best-iptv" class="region-card-link">
-        <span class="flag-icon">🇨🇦</span>
-        <div class="region-info"><h3>Best Canada IPTV</h3><p>NHL, CFL, Raptors, Blue Jays, TSN</p></div>
-        <i class="fas fa-arrow-right"></i>
-      </a>
-      <a href="/arab-best-iptv" class="region-card-link">
-        <span class="flag-icon">🇸🇦🇦🇪🇶🇦🇰🇼🇴🇲🇧🇭</span>
-        <div class="region-info"><h3>Best Arab & GCC IPTV</h3><p>beIN SPORTS 4K, MBC, OSN, Rotana, Saudi League</p></div>
-        <i class="fas fa-arrow-right"></i>
-      </a>
-      <a href="/nederland-best-iptv" class="region-card-link">
-        <span class="flag-icon">🇳🇱</span>
-        <div class="region-info"><h3>Best Netherlands IPTV</h3><p>Eredivisie, ESPN, Ziggo Sport, KNVB Beker</p></div>
-        <i class="fas fa-arrow-right"></i>
-      </a>
-    </div>
-  </div>
-
   <div class="device-guide-section">
     <div class="device-guide-card">
       <i class="fab fa-amazon"></i>
       <h2>📺 Best IPTV for Firestick 2027</h2>
       <p>Complete guide to set up IPTV on Amazon Firestick. Learn how to install IPTV Smarters Pro, TiviMate, fix buffering, and optimize streaming quality.</p>
-      <!-- هنا تم تغيير الرابط فقط -->
       <a href="/firestick-iptv-best" class="device-guide-btn"><i class="fas fa-play-circle"></i> Read the Complete Guide →</a>
     </div>
   </div>
@@ -1368,6 +1535,112 @@
       document.body.style.overflow = '';
     });
   });
+
+  // Drag / Swipe + Seamless Loop for Country IPTV Cards
+  (function () {
+    const scroller = document.getElementById('regionDragScroller');
+    if (!scroller) return;
+
+    let isDown = false;
+    let hasDragged = false;
+    let startX = 0;
+    let startScrollLeft = 0;
+    let isHovered = false;
+    let resumeTimer = null;
+
+    function pauseAuto(delay) {
+      isHovered = true;
+      clearTimeout(resumeTimer);
+      if (delay) {
+        resumeTimer = setTimeout(function () {
+          isHovered = false;
+        }, delay);
+      }
+    }
+
+    function resumeAuto() {
+      clearTimeout(resumeTimer);
+      isHovered = false;
+    }
+
+    scroller.addEventListener('mousedown', function (e) {
+      if (e.button !== 0) return;
+      isDown = true;
+      hasDragged = false;
+      scroller.classList.add('dragging');
+      startX = e.pageX - scroller.offsetLeft;
+      startScrollLeft = scroller.scrollLeft;
+      pauseAuto();
+    });
+
+    window.addEventListener('mouseup', function () {
+      if (!isDown) return;
+      isDown = false;
+      scroller.classList.remove('dragging');
+      pauseAuto(1000);
+    });
+
+    scroller.addEventListener('mouseleave', function () {
+      if (!isDown) {
+        resumeAuto();
+      }
+    });
+
+    scroller.addEventListener('mouseenter', function () {
+      pauseAuto();
+    });
+
+    scroller.addEventListener('mousemove', function (e) {
+      if (!isDown) return;
+      const x = e.pageX - scroller.offsetLeft;
+      const walk = (x - startX) * 1.55;
+      if (Math.abs(walk) > 6) {
+        hasDragged = true;
+        e.preventDefault();
+      }
+      scroller.scrollLeft = startScrollLeft - walk;
+    });
+
+    scroller.addEventListener('touchstart', function () {
+      pauseAuto();
+    }, { passive: true });
+
+    scroller.addEventListener('touchend', function () {
+      pauseAuto(1300);
+    }, { passive: true });
+
+    scroller.addEventListener('click', function (e) {
+      if (hasDragged) {
+        e.preventDefault();
+        e.stopPropagation();
+        hasDragged = false;
+      }
+    }, true);
+
+    let lastTime = performance.now();
+    const speedPxPerSec = 125;
+
+    function tick(now) {
+      const dt = (now - lastTime) / 1000;
+      lastTime = now;
+
+      const halfWidth = scroller.scrollWidth / 2;
+      if (halfWidth > 0) {
+        if (!isDown && !isHovered) {
+          scroller.scrollLeft += speedPxPerSec * dt;
+        }
+        if (scroller.scrollLeft >= halfWidth) {
+          scroller.scrollLeft -= halfWidth;
+        } else if (scroller.scrollLeft < 0) {
+          scroller.scrollLeft += halfWidth;
+        }
+      }
+
+      requestAnimationFrame(tick);
+    }
+
+    requestAnimationFrame(tick);
+  })();
 </script>
 </body>
 </html>

@@ -190,6 +190,195 @@
     .hero-btn:hover { transform: scale(1.05); animation: none; }
     @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(255,215,0,0.4); } 70% { box-shadow: 0 0 0 15px rgba(255,215,0,0); } 100% { box-shadow: 0 0 0 0 rgba(255,215,0,0); } }
 
+    /* ===== LARGE VOD SHOWCASE + AUTO-SCROLL + LEFT/RIGHT SCROLL ===== */
+    .vod-showcase-section {
+      padding: 54px 0;
+      background: linear-gradient(180deg, #09090b 0%, #111115 50%, #09090b 100%);
+      border-top: 1px solid rgba(255,215,0,0.22);
+      border-bottom: 1px solid rgba(255,215,0,0.22);
+      overflow: hidden;
+    }
+    .vod-carousel-shell {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .vod-scroll-btn {
+      position: relative;
+      z-index: 5;
+      flex-shrink: 0;
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      border: 1.5px solid var(--accent-gold);
+      background: rgba(14, 14, 18, 0.94);
+      color: var(--accent-gold);
+      font-size: 1.15rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.72), 0 0 18px rgba(255, 215, 0, 0.2);
+      transition: transform 0.22s ease, background 0.22s ease, color 0.22s ease, box-shadow 0.22s ease;
+    }
+    .vod-scroll-btn:hover {
+      transform: scale(1.08);
+      background: linear-gradient(135deg, var(--accent-gold), #FFA500);
+      color: #0A0A0A;
+      box-shadow: 0 12px 30px rgba(255, 215, 0, 0.35);
+    }
+    .vod-scroll-btn:active {
+      transform: scale(0.96);
+    }
+    .vod-marquee-wrapper {
+      position: relative;
+      overflow-x: auto;
+      overflow-y: hidden;
+      width: 100%;
+      padding: 16px 6px 20px;
+      scroll-behavior: auto;
+      cursor: grab;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(255, 215, 0, 0.55) rgba(255, 255, 255, 0.06);
+      -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 3%, #000 97%, transparent 100%);
+      mask-image: linear-gradient(90deg, transparent 0%, #000 3%, #000 97%, transparent 100%);
+    }
+    .vod-marquee-wrapper.smooth-step {
+      scroll-behavior: smooth;
+    }
+    .vod-marquee-wrapper.dragging {
+      cursor: grabbing;
+      scroll-behavior: auto;
+      user-select: none;
+    }
+    .vod-marquee-wrapper::-webkit-scrollbar {
+      height: 8px;
+    }
+    .vod-marquee-wrapper::-webkit-scrollbar-track {
+      background: rgba(255, 255, 255, 0.06);
+      border-radius: 999px;
+    }
+    .vod-marquee-wrapper::-webkit-scrollbar-thumb {
+      background: linear-gradient(90deg, #B8860B, var(--accent-gold));
+      border-radius: 999px;
+    }
+    .vod-marquee-track {
+      display: flex;
+      align-items: stretch;
+      gap: 24px;
+      width: max-content;
+    }
+    .vod-poster-card {
+      flex-shrink: 0;
+      width: 310px;
+      border-radius: 22px;
+      padding: 10px;
+      background: linear-gradient(150deg, rgba(255,215,0,0.52), rgba(255,165,0,0.14) 45%, rgba(18,18,24,0.98));
+      border: 1.5px solid rgba(255,215,0,0.5);
+      box-shadow: 0 16px 36px rgba(0,0,0,0.72), inset 0 1px 0 rgba(255,255,255,0.14);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+      cursor: pointer;
+      position: relative;
+    }
+    .vod-poster-card:hover {
+      transform: translateY(-8px) scale(1.02);
+      border-color: var(--accent-gold);
+      box-shadow: 0 24px 48px rgba(0,0,0,0.88), 0 0 28px rgba(255,215,0,0.28);
+    }
+    .vod-poster-frame {
+      position: relative;
+      width: 100%;
+      height: 420px;
+      border-radius: 16px;
+      overflow: hidden;
+      background: #0d0d10;
+    }
+    .vod-poster-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.45s ease, filter 0.35s ease;
+      pointer-events: none;
+    }
+    .vod-poster-card:hover .vod-poster-frame img {
+      transform: scale(1.05);
+      filter: brightness(1.06);
+    }
+    .vod-poster-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(10,10,10,0.86);
+      backdrop-filter: blur(6px);
+      color: var(--accent-gold);
+      border: 1px solid rgba(255,215,0,0.65);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+    .vod-poster-caption {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 8px 4px;
+      font-size: 0.84rem;
+      color: #e6e6ec;
+      font-weight: 700;
+    }
+    .vod-poster-caption i {
+      color: var(--accent-gold);
+      font-size: 0.88rem;
+    }
+
+    /* Lightbox Modal */
+    .vod-lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      background: rgba(0,0,0,0.88);
+      backdrop-filter: blur(8px);
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .vod-lightbox.open { display: flex; }
+    .vod-lightbox-box {
+      position: relative;
+      max-width: 620px;
+      width: 100%;
+      background: #121216;
+      border: 1.5px solid var(--accent-gold);
+      border-radius: 22px;
+      padding: 16px;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.85);
+      text-align: center;
+    }
+    .vod-lightbox-box img {
+      width: 100%;
+      max-height: 78vh;
+      object-fit: contain;
+      border-radius: 14px;
+      display: block;
+    }
+    .vod-lightbox-close {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid var(--accent-gold);
+      background: rgba(10,10,10,0.92);
+      color: var(--accent-gold);
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+
     .section-title { text-align: center; font-size: 1.8rem; margin-bottom: 15px; color: var(--accent-gold); }
     .section-sub { text-align: center; color: #aaa; max-width: 700px; margin: 0 auto 35px; font-size: 0.9rem; }
     .section-title:after { content: ''; display: block; width: 60px; height: 3px; background: linear-gradient(90deg, var(--accent-gold), #FFA500); margin: 12px auto 0; border-radius: 2px; }
@@ -329,6 +518,9 @@
       .hero-banner-image { max-width: 100%; margin: 15px auto; }
       .section-title { font-size: 1.4rem; }
       .seo-content { padding: 25px 20px; }
+      .vod-scroll-btn { width: 42px; height: 42px; font-size: 1rem; }
+      .vod-poster-card { width: 255px; }
+      .vod-poster-frame { height: 350px; }
     }
   </style>
 </head>
@@ -384,6 +576,198 @@
     <button class="hero-btn" onclick="window.open('https://wa.me/212600160196?text=I%20want%20a%20free%20trial%20for%20SolaraTV%20VOD%202027','_blank','noopener,noreferrer')">🚀 Start Your Free VOD Trial</button>
   </div>
 </section>
+
+<!-- VOD POSTERS MOVING SHOWCASE -->
+<section class="vod-showcase-section" aria-label="Featured SolaraTV VOD Posters">
+  <div class="container">
+    <h2 class="section-title">🎞️ Featured SolaraTV VOD Posters 2027</h2>
+    <p class="section-sub">Auto-scrolling showcase • Use left/right arrows or drag to scroll • Hover to pause • Click any poster for a full preview.</p>
+
+    <div class="vod-carousel-shell">
+      <button type="button" class="vod-scroll-btn" id="vodScrollLeft" aria-label="Scroll posters left">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+
+      <div class="vod-marquee-wrapper" id="vodMarqueeWrapper">
+        <div class="vod-marquee-track" id="vodMarqueeTrack">
+          <!-- Set 1 -->
+          <div class="vod-poster-card" onclick="openVodLightbox('https://lumiere-a.akamaihd.net/v1/images/p_disneymovies_hexed_v2_fd40921f.jpeg', 'SolaraTV VOD Poster 1')">
+            <div class="vod-poster-frame">
+              <span class="vod-poster-badge">4K VOD</span>
+              <img src="https://lumiere-a.akamaihd.net/v1/images/p_disneymovies_hexed_v2_fd40921f.jpeg" alt="SolaraTV VOD Poster 1" loading="lazy" decoding="async">
+            </div>
+            <div class="vod-poster-caption"><span>Featured Title 01</span><i class="fas fa-expand-alt"></i></div>
+          </div>
+
+          <div class="vod-poster-card" onclick="openVodLightbox('https://lumiere-a.akamaihd.net/v1/images/au_movies_disney_moana-live-action_payoff_poster_clean_52b80375.jpeg', 'SolaraTV VOD Poster 2')">
+            <div class="vod-poster-frame">
+              <span class="vod-poster-badge">4K VOD</span>
+              <img src="https://lumiere-a.akamaihd.net/v1/images/au_movies_disney_moana-live-action_payoff_poster_clean_52b80375.jpeg" alt="SolaraTV VOD Poster 2" loading="lazy" decoding="async">
+            </div>
+            <div class="vod-poster-caption"><span>Featured Title 02</span><i class="fas fa-expand-alt"></i></div>
+          </div>
+
+          <div class="vod-poster-card" onclick="openVodLightbox('https://www.projectorreviews.com/wp-content/uploads/2026/04/Avatar.jpg', 'SolaraTV VOD Poster 3')">
+            <div class="vod-poster-frame">
+              <span class="vod-poster-badge">ULTRA HD</span>
+              <img src="https://www.projectorreviews.com/wp-content/uploads/2026/04/Avatar.jpg" alt="SolaraTV VOD Poster 3" loading="lazy" decoding="async">
+            </div>
+            <div class="vod-poster-caption"><span>Featured Title 03</span><i class="fas fa-expand-alt"></i></div>
+          </div>
+
+          <div class="vod-poster-card" onclick="openVodLightbox('https://m.media-amazon.com/images/S/pv-target-images/7f5933dfe35f304f8df4cb2c58a8860834d76480076039ade129aa24b6ec6c0d._UR1920,1080_.jpg', 'SolaraTV VOD Poster 4')">
+            <div class="vod-poster-frame">
+              <span class="vod-poster-badge">4K VOD</span>
+              <img src="https://m.media-amazon.com/images/S/pv-target-images/7f5933dfe35f304f8df4cb2c58a8860834d76480076039ade129aa24b6ec6c0d._UR1920,1080_.jpg" alt="SolaraTV VOD Poster 4" loading="lazy" decoding="async">
+            </div>
+            <div class="vod-poster-caption"><span>Featured Title 04</span><i class="fas fa-expand-alt"></i></div>
+          </div>
+
+          <div class="vod-poster-card" onclick="openVodLightbox('https://m.media-amazon.com/images/M/MV5BYjQzNTk0OTUtNGIxMy00YzNmLTk4MTMtOWNhNGIxMDgyZTA1XkEyXkFqcGc@._V1_.jpg', 'SolaraTV VOD Poster 5')">
+            <div class="vod-poster-frame">
+              <span class="vod-poster-badge">HD VOD</span>
+              <img src="https://m.media-amazon.com/images/M/MV5BYjQzNTk0OTUtNGIxMy00YzNmLTk4MTMtOWNhNGIxMDgyZTA1XkEyXkFqcGc@._V1_.jpg" alt="SolaraTV VOD Poster 5" loading="lazy" decoding="async">
+            </div>
+            <div class="vod-poster-caption"><span>Featured Title 05</span><i class="fas fa-expand-alt"></i></div>
+          </div>
+
+          <div class="vod-poster-card" onclick="openVodLightbox('https://m.media-amazon.com/images/M/MV5BNGEwYWZkN2UtOTQ5Mi00MGQzLWEzNjYtMWMyNDBkMTkzMWNkXkEyXkFqcGc@._V1_.jpg', 'SolaraTV VOD Poster 6')">
+            <div class="vod-poster-frame">
+              <span class="vod-poster-badge">HD VOD</span>
+              <img src="https://m.media-amazon.com/images/M/MV5BNGEwYWZkN2UtOTQ5Mi00MGQzLWEzNjYtMWMyNDBkMTkzMWNkXkEyXkFqcGc@._V1_.jpg" alt="SolaraTV VOD Poster 6" loading="lazy" decoding="async">
+            </div>
+            <div class="vod-poster-caption"><span>Featured Title 06</span><i class="fas fa-expand-alt"></i></div>
+          </div>
+
+          <div class="vod-poster-card" onclick="openVodLightbox('https://www.destroythebrain.com/wp-content/uploads/2012/07/the-amazing-spider-man-new-poster-scaled.jpg', 'SolaraTV VOD Poster 7')">
+            <div class="vod-poster-frame">
+              <span class="vod-poster-badge">4K VOD</span>
+              <img src="https://www.destroythebrain.com/wp-content/uploads/2012/07/the-amazing-spider-man-new-poster-scaled.jpg" alt="SolaraTV VOD Poster 7" loading="lazy" decoding="async">
+            </div>
+            <div class="vod-poster-caption"><span>Featured Title 07</span><i class="fas fa-expand-alt"></i></div>
+          </div>
+
+          <div class="vod-poster-card" onclick="openVodLightbox('https://m.media-amazon.com/images/M/MV5BNjIzMGY3MzMtNDVlMS00MGU1LTkyNTItMmI4Mzk0Mjg3OTBkXkEyXkFqcGc@._V1_.jpg', 'SolaraTV VOD Poster 8')">
+            <div class="vod-poster-frame">
+              <span class="vod-poster-badge">HD VOD</span>
+              <img src="https://m.media-amazon.com/images/M/MV5BNjIzMGY3MzMtNDVlMS00MGU1LTkyNTItMmI4Mzk0Mjg3OTBkXkEyXkFqcGc@._V1_.jpg" alt="SolaraTV VOD Poster 8" loading="lazy" decoding="async">
+            </div>
+            <div class="vod-poster-caption"><span>Featured Title 08</span><i class="fas fa-expand-alt"></i></div>
+          </div>
+
+          <div class="vod-poster-card" onclick="openVodLightbox('https://m.media-amazon.com/images/M/MV5BMzY5OGJhYzItNGQyOS00NmU3LWFhOWMtNGY1OGVlNTlmYjc0XkEyXkFqcGc@._V1_.jpg', 'SolaraTV VOD Poster 9')">
+            <div class="vod-poster-frame">
+              <span class="vod-poster-badge">HD VOD</span>
+              <img src="https://m.media-amazon.com/images/M/MV5BMzY5OGJhYzItNGQyOS00NmU3LWFhOWMtNGY1OGVlNTlmYjc0XkEyXkFqcGc@._V1_.jpg" alt="SolaraTV VOD Poster 9" loading="lazy" decoding="async">
+            </div>
+            <div class="vod-poster-caption"><span>Featured Title 09</span><i class="fas fa-expand-alt"></i></div>
+          </div>
+
+          <div class="vod-poster-card" onclick="openVodLightbox('https://image.tmdb.org/t/p/original/sj6wC3ZPG6XpgCFny4kXMHdZeN.jpg', 'SolaraTV VOD Poster 10')">
+            <div class="vod-poster-frame">
+              <span class="vod-poster-badge">4K VOD</span>
+              <img src="https://image.tmdb.org/t/p/original/sj6wC3ZPG6XpgCFny4kXMHdZeN.jpg" alt="SolaraTV VOD Poster 10" loading="lazy" decoding="async">
+            </div>
+            <div class="vod-poster-caption"><span>Featured Title 10</span><i class="fas fa-expand-alt"></i></div>
+          </div>
+
+          <!-- Set 2 (Seamless Loop) -->
+          <div class="vod-poster-card" onclick="openVodLightbox('https://lumiere-a.akamaihd.net/v1/images/p_disneymovies_hexed_v2_fd40921f.jpeg', 'SolaraTV VOD Poster 1')">
+            <div class="vod-poster-frame">
+              <span class="vod-poster-badge">4K VOD</span>
+              <img src="https://lumiere-a.akamaihd.net/v1/images/p_disneymovies_hexed_v2_fd40921f.jpeg" alt="SolaraTV VOD Poster 1" loading="lazy" decoding="async">
+            </div>
+            <div class="vod-poster-caption"><span>Featured Title 01</span><i class="fas fa-expand-alt"></i></div>
+          </div>
+
+          <div class="vod-poster-card" onclick="openVodLightbox('https://lumiere-a.akamaihd.net/v1/images/au_movies_disney_moana-live-action_payoff_poster_clean_52b80375.jpeg', 'SolaraTV VOD Poster 2')">
+            <div class="vod-poster-frame">
+              <span class="vod-poster-badge">4K VOD</span>
+              <img src="https://lumiere-a.akamaihd.net/v1/images/au_movies_disney_moana-live-action_payoff_poster_clean_52b80375.jpeg" alt="SolaraTV VOD Poster 2" loading="lazy" decoding="async">
+            </div>
+            <div class="vod-poster-caption"><span>Featured Title 02</span><i class="fas fa-expand-alt"></i></div>
+          </div>
+
+          <div class="vod-poster-card" onclick="openVodLightbox('https://www.projectorreviews.com/wp-content/uploads/2026/04/Avatar.jpg', 'SolaraTV VOD Poster 3')">
+            <div class="vod-poster-frame">
+              <span class="vod-poster-badge">ULTRA HD</span>
+              <img src="https://www.projectorreviews.com/wp-content/uploads/2026/04/Avatar.jpg" alt="SolaraTV VOD Poster 3" loading="lazy" decoding="async">
+            </div>
+            <div class="vod-poster-caption"><span>Featured Title 03</span><i class="fas fa-expand-alt"></i></div>
+          </div>
+
+          <div class="vod-poster-card" onclick="openVodLightbox('https://m.media-amazon.com/images/S/pv-target-images/7f5933dfe35f304f8df4cb2c58a8860834d76480076039ade129aa24b6ec6c0d._UR1920,1080_.jpg', 'SolaraTV VOD Poster 4')">
+            <div class="vod-poster-frame">
+              <span class="vod-poster-badge">4K VOD</span>
+              <img src="https://m.media-amazon.com/images/S/pv-target-images/7f5933dfe35f304f8df4cb2c58a8860834d76480076039ade129aa24b6ec6c0d._UR1920,1080_.jpg" alt="SolaraTV VOD Poster 4" loading="lazy" decoding="async">
+            </div>
+            <div class="vod-poster-caption"><span>Featured Title 04</span><i class="fas fa-expand-alt"></i></div>
+          </div>
+
+          <div class="vod-poster-card" onclick="openVodLightbox('https://m.media-amazon.com/images/M/MV5BYjQzNTk0OTUtNGIxMy00YzNmLTk4MTMtOWNhNGIxMDgyZTA1XkEyXkFqcGc@._V1_.jpg', 'SolaraTV VOD Poster 5')">
+            <div class="vod-poster-frame">
+              <span class="vod-poster-badge">HD VOD</span>
+              <img src="https://m.media-amazon.com/images/M/MV5BYjQzNTk0OTUtNGIxMy00YzNmLTk4MTMtOWNhNGIxMDgyZTA1XkEyXkFqcGc@._V1_.jpg" alt="SolaraTV VOD Poster 5" loading="lazy" decoding="async">
+            </div>
+            <div class="vod-poster-caption"><span>Featured Title 05</span><i class="fas fa-expand-alt"></i></div>
+          </div>
+
+          <div class="vod-poster-card" onclick="openVodLightbox('https://m.media-amazon.com/images/M/MV5BNGEwYWZkN2UtOTQ5Mi00MGQzLWEzNjYtMWMyNDBkMTkzMWNkXkEyXkFqcGc@._V1_.jpg', 'SolaraTV VOD Poster 6')">
+            <div class="vod-poster-frame">
+              <span class="vod-poster-badge">HD VOD</span>
+              <img src="https://m.media-amazon.com/images/M/MV5BNGEwYWZkN2UtOTQ5Mi00MGQzLWEzNjYtMWMyNDBkMTkzMWNkXkEyXkFqcGc@._V1_.jpg" alt="SolaraTV VOD Poster 6" loading="lazy" decoding="async">
+            </div>
+            <div class="vod-poster-caption"><span>Featured Title 06</span><i class="fas fa-expand-alt"></i></div>
+          </div>
+
+          <div class="vod-poster-card" onclick="openVodLightbox('https://www.destroythebrain.com/wp-content/uploads/2012/07/the-amazing-spider-man-new-poster-scaled.jpg', 'SolaraTV VOD Poster 7')">
+            <div class="vod-poster-frame">
+              <span class="vod-poster-badge">4K VOD</span>
+              <img src="https://www.destroythebrain.com/wp-content/uploads/2012/07/the-amazing-spider-man-new-poster-scaled.jpg" alt="SolaraTV VOD Poster 7" loading="lazy" decoding="async">
+            </div>
+            <div class="vod-poster-caption"><span>Featured Title 07</span><i class="fas fa-expand-alt"></i></div>
+          </div>
+
+          <div class="vod-poster-card" onclick="openVodLightbox('https://m.media-amazon.com/images/M/MV5BNjIzMGY3MzMtNDVlMS00MGU1LTkyNTItMmI4Mzk0Mjg3OTBkXkEyXkFqcGc@._V1_.jpg', 'SolaraTV VOD Poster 8')">
+            <div class="vod-poster-frame">
+              <span class="vod-poster-badge">HD VOD</span>
+              <img src="https://m.media-amazon.com/images/M/MV5BNjIzMGY3MzMtNDVlMS00MGU1LTkyNTItMmI4Mzk0Mjg3OTBkXkEyXkFqcGc@._V1_.jpg" alt="SolaraTV VOD Poster 8" loading="lazy" decoding="async">
+            </div>
+            <div class="vod-poster-caption"><span>Featured Title 08</span><i class="fas fa-expand-alt"></i></div>
+          </div>
+
+          <div class="vod-poster-card" onclick="openVodLightbox('https://m.media-amazon.com/images/M/MV5BMzY5OGJhYzItNGQyOS00NmU3LWFhOWMtNGY1OGVlNTlmYjc0XkEyXkFqcGc@._V1_.jpg', 'SolaraTV VOD Poster 9')">
+            <div class="vod-poster-frame">
+              <span class="vod-poster-badge">HD VOD</span>
+              <img src="https://m.media-amazon.com/images/M/MV5BMzY5OGJhYzItNGQyOS00NmU3LWFhOWMtNGY1OGVlNTlmYjc0XkEyXkFqcGc@._V1_.jpg" alt="SolaraTV VOD Poster 9" loading="lazy" decoding="async">
+            </div>
+            <div class="vod-poster-caption"><span>Featured Title 09</span><i class="fas fa-expand-alt"></i></div>
+          </div>
+
+          <div class="vod-poster-card" onclick="openVodLightbox('https://image.tmdb.org/t/p/original/sj6wC3ZPG6XpgCFny4kXMHdZeN.jpg', 'SolaraTV VOD Poster 10')">
+            <div class="vod-poster-frame">
+              <span class="vod-poster-badge">4K VOD</span>
+              <img src="https://image.tmdb.org/t/p/original/sj6wC3ZPG6XpgCFny4kXMHdZeN.jpg" alt="SolaraTV VOD Poster 10" loading="lazy" decoding="async">
+            </div>
+            <div class="vod-poster-caption"><span>Featured Title 10</span><i class="fas fa-expand-alt"></i></div>
+          </div>
+        </div>
+      </div>
+
+      <button type="button" class="vod-scroll-btn" id="vodScrollRight" aria-label="Scroll posters right">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX MODAL -->
+<div class="vod-lightbox" id="vodLightbox" onclick="closeVodLightbox(event)">
+  <div class="vod-lightbox-box">
+    <button class="vod-lightbox-close" onclick="closeVodLightbox(event, true)" aria-label="Close preview">&times;</button>
+    <img id="vodLightboxImg" src="" alt="VOD Poster Preview">
+  </div>
+</div>
 
 <!-- VOD CATEGORIES -->
 <section style="padding: 60px 0; background: linear-gradient(135deg, #0D0D0D, #111);">
@@ -642,6 +1026,156 @@
       if (!isOpen) item.classList.add('active');
     });
   });
+
+  // VOD Horizontal Scroll + Drag + Auto-Motion
+  (function() {
+    const wrapper = document.getElementById('vodMarqueeWrapper');
+    const track = document.getElementById('vodMarqueeTrack');
+    const btnLeft = document.getElementById('vodScrollLeft');
+    const btnRight = document.getElementById('vodScrollRight');
+    if (!wrapper || !track) return;
+
+    const AUTO_SPEED = 55; // بكسل في الثانية
+    let isDragging = false;
+    let hasDragged = false;
+    let isHovering = false;
+    let manualPauseUntil = 0;
+    let startX = 0;
+    let startScrollLeft = 0;
+    let fractionalScroll = 0;
+
+    function pauseBriefly(ms = 1800) {
+      manualPauseUntil = performance.now() + ms;
+    }
+
+    function normalizeLoop() {
+      const halfWidth = track.scrollWidth / 2;
+      if (halfWidth <= 0) return 0;
+      if (wrapper.scrollLeft >= halfWidth) {
+        wrapper.scrollLeft -= halfWidth;
+      } else if (wrapper.scrollLeft < 0) {
+        wrapper.scrollLeft += halfWidth;
+      }
+      return halfWidth;
+    }
+
+    function stepScroll(direction) {
+      const card = track.querySelector('.vod-poster-card');
+      const distance = card ? (card.offsetWidth + 24) * 2 : 660;
+      const halfWidth = track.scrollWidth / 2;
+
+      if (direction < 0 && wrapper.scrollLeft <= 10 && halfWidth > 0) {
+        wrapper.scrollLeft += halfWidth;
+      }
+
+      wrapper.classList.add('smooth-step');
+      wrapper.scrollBy({ left: direction * distance, behavior: 'smooth' });
+      pauseBriefly(2200);
+
+      setTimeout(() => {
+        wrapper.classList.remove('smooth-step');
+        fractionalScroll = wrapper.scrollLeft;
+        normalizeLoop();
+      }, 650);
+    }
+
+    btnLeft?.addEventListener('click', () => stepScroll(-1));
+    btnRight?.addEventListener('click', () => stepScroll(1));
+
+    wrapper.addEventListener('mouseenter', () => { isHovering = true; });
+    wrapper.addEventListener('mouseleave', () => {
+      isHovering = false;
+      fractionalScroll = wrapper.scrollLeft;
+    });
+
+    wrapper.addEventListener('mousedown', (e) => {
+      isDragging = true;
+      hasDragged = false;
+      wrapper.classList.remove('smooth-step');
+      startX = e.pageX - wrapper.offsetLeft;
+      startScrollLeft = wrapper.scrollLeft;
+      wrapper.classList.add('dragging');
+      pauseBriefly(2500);
+    });
+
+    window.addEventListener('mouseup', () => {
+      if (!isDragging) return;
+      isDragging = false;
+      wrapper.classList.remove('dragging');
+      fractionalScroll = wrapper.scrollLeft;
+      pauseBriefly(1400);
+      setTimeout(() => { hasDragged = false; }, 80);
+    });
+
+    wrapper.addEventListener('mousemove', (e) => {
+      if (!isDragging) return;
+      e.preventDefault();
+      const x = e.pageX - wrapper.offsetLeft;
+      const walk = (x - startX) * 1.35;
+      if (Math.abs(walk) > 6) hasDragged = true;
+      wrapper.scrollLeft = startScrollLeft - walk;
+      normalizeLoop();
+    });
+
+    wrapper.addEventListener('touchstart', () => { pauseBriefly(2500); }, { passive: true });
+    wrapper.addEventListener('touchend', () => {
+      fractionalScroll = wrapper.scrollLeft;
+      pauseBriefly(1400);
+    }, { passive: true });
+    wrapper.addEventListener('wheel', () => {
+      pauseBriefly(1600);
+      setTimeout(() => { fractionalScroll = wrapper.scrollLeft; }, 250);
+    }, { passive: true });
+
+    track.querySelectorAll('.vod-poster-card').forEach(card => {
+      card.addEventListener('click', (e) => {
+        if (hasDragged) e.stopImmediatePropagation();
+      }, true);
+    });
+
+    let lastTime = performance.now();
+    fractionalScroll = wrapper.scrollLeft;
+
+    function autoLoop(now) {
+      const dt = Math.min((now - lastTime) / 1000, 0.1);
+      lastTime = now;
+
+      const halfWidth = track.scrollWidth / 2;
+      const canAutoScroll = !isDragging && !isHovering && now >= manualPauseUntil && halfWidth > 0;
+
+      if (canAutoScroll) {
+        if (Math.abs(wrapper.scrollLeft - fractionalScroll) > 4) {
+          fractionalScroll = wrapper.scrollLeft;
+        }
+        fractionalScroll += AUTO_SPEED * dt;
+        if (fractionalScroll >= halfWidth) {
+          fractionalScroll -= halfWidth;
+        }
+        wrapper.scrollLeft = fractionalScroll;
+      }
+
+      requestAnimationFrame(autoLoop);
+    }
+
+    requestAnimationFrame(autoLoop);
+  })();
+
+  // VOD Lightbox Preview
+  function openVodLightbox(src, alt) {
+    const lightbox = document.getElementById('vodLightbox');
+    const img = document.getElementById('vodLightboxImg');
+    img.src = src;
+    img.alt = alt;
+    lightbox.classList.add('open');
+  }
+
+  function closeVodLightbox(event, forceClose) {
+    const lightbox = document.getElementById('vodLightbox');
+    if (forceClose || event.target === lightbox) {
+      lightbox.classList.remove('open');
+      document.getElementById('vodLightboxImg').src = '';
+    }
+  }
 </script>
 </body>
 </html>

@@ -131,13 +131,89 @@
     .btn-primary { background: linear-gradient(135deg, var(--accent-gold), #B8860B); color: #0A0A0A; font-weight: bold; }
     .btn-whatsapp { background: #25D366; color: white; }
     
-    /* Hero Section with image banner */
+    /* Hero Section */
     .hero { text-align: center; background: linear-gradient(135deg, rgba(10,10,10,0.92), rgba(0,0,0,0.85)), url('https://i.ibb.co/1G1CJ65v/1000098885.jpg') center/cover; padding: 50px 0 45px; width: 100%; background-size: cover; background-position: center; }
     .hero h1 { font-size: 2rem; margin-bottom: 15px; line-height: 1.3; word-break: break-word; }
     .hero h1 span { background: linear-gradient(135deg, var(--accent-gold), #FFA500); -webkit-background-clip: text; background-clip: text; color: transparent; }
     .hero p { font-size: 1rem; max-width: 750px; margin: 0 auto 20px; color: #e0e0e0; }
     
-    /* ✅ Neue Bildposition: direkt unter der Hauptüberschrift */
+    /* ✅ شريط الصور المتحرك الاحترافي (Animated Image Slider) */
+    .hero-marquee-wrapper {
+      max-width: 900px;
+      margin: 25px auto 30px;
+      overflow: hidden;
+      position: relative;
+      border-radius: 20px;
+      padding: 16px 0;
+      background: linear-gradient(145deg, rgba(17,17,17,0.85), rgba(5,5,5,0.95));
+      border: 1px solid rgba(255, 215, 0, 0.45);
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.65), 0 0 20px rgba(255, 215, 0, 0.12);
+    }
+    .hero-marquee-wrapper::before,
+    .hero-marquee-wrapper::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      width: 65px;
+      height: 100%;
+      z-index: 2;
+      pointer-events: none;
+    }
+    .hero-marquee-wrapper::before {
+      left: 0;
+      background: linear-gradient(to right, #0A0A0A, transparent);
+    }
+    .hero-marquee-wrapper::after {
+      right: 0;
+      background: linear-gradient(to left, #0A0A0A, transparent);
+    }
+    .hero-marquee-track {
+      display: flex;
+      gap: 20px;
+      width: max-content;
+      animation: scrollMarquee 22s linear infinite;
+    }
+    .hero-marquee-wrapper:hover .hero-marquee-track {
+      animation-play-state: paused;
+    }
+    .marquee-card {
+      width: 240px;
+      height: 165px;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 2px solid rgba(255, 215, 0, 0.6);
+      background: #141414;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 6px;
+      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+    .marquee-card:hover {
+      transform: scale(1.05);
+      border-color: var(--accent-gold);
+      box-shadow: 0 10px 25px rgba(255, 215, 0, 0.25);
+    }
+    .marquee-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 10px;
+      display: block;
+    }
+    .marquee-card img.logo-fit {
+      object-fit: contain;
+      background: #FFFFFF;
+      padding: 10px;
+    }
+    @keyframes scrollMarquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(calc(-50% - 10px)); }
+    }
+
+    /* ✅ صورة البانر الرئيسية */
     .hero-banner-image {
       max-width: 700px;
       width: 100%;
@@ -227,6 +303,7 @@
       .hero h1 { font-size: 1.3rem; } 
       .container { padding: 0 15px; }
       .hero-banner-image { max-width: 100%; margin: 15px auto; }
+      .marquee-card { width: 190px; height: 135px; }
     }
   </style>
 </head>
@@ -260,7 +337,33 @@
     <div class="trustscore-badge"><i class="fas fa-crown"></i> #1 Rated Bester IPTV Anbieter Deutschland 2026</div>
     <h1>#1 Rated Germany IPTV | <span>Bester IPTV Anbieter Deutschland</span> | Premium IPTV Abo inkl. Bundesliga & Champions League in HD</h1>
     
-    <!-- ✅ NEUES BILD: direkt unter der Hauptüberschrift, ausgetauscht gegen das neue Bild von ibb.co -->
+    <!-- ✅ شريط الصور المتحرك الاحترافي تحت العنوان الرئيسي مباشرة -->
+    <div class="hero-marquee-wrapper">
+      <div class="hero-marquee-track">
+        <!-- المجموعة الأولى -->
+        <div class="marquee-card">
+          <img src="https://www.solaratv.tv/1702639057-212160a01bfb.2e16d0ba.fill-600x750.webp" alt="Bundesliga Live Streaming Deutschland" loading="eager">
+        </div>
+        <div class="marquee-card">
+          <img src="https://www.solaratv.tv/Bundesliga_logo_(2017).svg.png" alt="Bundesliga Logo HD" class="logo-fit" loading="eager">
+        </div>
+        <div class="marquee-card">
+          <img src="https://www.solaratv.tv/all-bundesliga-champions-since-its-foundation-v0-gj3qvihyi8wc1.jpeg" alt="Alle Bundesliga Meister - SolaraTV" loading="eager">
+        </div>
+        <!-- المجموعة المكررة للحركة المستمرة بدون تقطع -->
+        <div class="marquee-card" aria-hidden="true">
+          <img src="https://www.solaratv.tv/1702639057-212160a01bfb.2e16d0ba.fill-600x750.webp" alt="Bundesliga Live Streaming Deutschland">
+        </div>
+        <div class="marquee-card" aria-hidden="true">
+          <img src="https://www.solaratv.tv/Bundesliga_logo_(2017).svg.png" alt="Bundesliga Logo HD" class="logo-fit">
+        </div>
+        <div class="marquee-card" aria-hidden="true">
+          <img src="https://www.solaratv.tv/all-bundesliga-champions-since-its-foundation-v0-gj3qvihyi8wc1.jpeg" alt="Alle Bundesliga Meister - SolaraTV">
+        </div>
+      </div>
+    </div>
+
+    <!-- ✅ البانر الرئيسي -->
     <div class="hero-banner-image">
       <img src="https://i.ibb.co/xqp0Yp84/file-00000000a04881f4b33699b0433ea58f.png" alt="SolaraTV - Bester IPTV Anbieter Deutschland 2026 Premium Abo" draggable="false" loading="eager">
     </div>

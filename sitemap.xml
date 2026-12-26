@@ -2,17 +2,9 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <!-- Main pages -->
-  <url><loc>https://www.solaratv.tv/</loc><lastmod>2026-06-03</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://www.solaratv.tv/home</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://www.solaratv.tv/home</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://www.solaratv.tv/solara-iptv</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.95</priority></url>
   <url><loc>https://www.solaratv.tv/solaratv-vod</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.solaratv.tv/movies</loc><lastmod>2026-06-03</lastmod><changefreq>daily</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.solaratv.tv/channels</loc><lastmod>2026-06-03</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.solaratv.tv/pricing</loc><lastmod>2026-06-03</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.solaratv.tv/reseller</loc><lastmod>2026-06-03</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-
-  <!-- Clean URL without .html (New Page) -->
-  <url><loc>https://www.solaratv.tv/iptv4cheap</loc><lastmod>2026-10-14</lastmod><changefreq>weekly</changefreq><priority>0.95</priority></url>
 
   <!-- Country-specific IPTV pages -->
   <url><loc>https://www.solaratv.tv/uk-iptv</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
@@ -20,10 +12,6 @@
   <url><loc>https://www.solaratv.tv/iptv-canada</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://www.solaratv.tv/iptv-australia</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://www.solaratv.tv/german-iptv</loc><lastmod>2026-11-27</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.solaratv.tv/arab-best-iptv</loc><lastmod>2026-06-03</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.solaratv.tv/ireland-best-iptv</loc><lastmod>2026-06-09</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.solaratv.tv/nederland-best-iptv</loc><lastmod>2026-06-10</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://www.solaratv.tv/sweden-best-iptv</loc><lastmod>2026-10-17</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://www.solaratv.tv/iptv-france</loc><lastmod>2026-12-09</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
 
   <!-- Guides & reviews -->
@@ -33,52 +21,17 @@
   <url><loc>https://www.solaratv.tv/iptv-australia-guide</loc><lastmod>2026-12-13</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://www.solaratv.tv/best-iptv-australia-2027</loc><lastmod>2026-12-12</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://www.solaratv.tv/setup-iptv-smart-tv</loc><lastmod>2026-11-27</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://www.solaratv.tv/setup-iptv-firestick</loc><lastmod>2026-11-22</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.solaratv.tv/setup-iptv-firestick</loc><lastmod>2026-11-22</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
   <url><loc>https://www.solaratv.tv/firestick-iptv-best</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-
-  <!-- Added new pages -->
   <url><loc>https://www.solaratv.tv/iptv-hardware-app-guide</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
   <url><loc>https://www.solaratv.tv/iptv-smarters-pro-guide</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://www.solaratv.tv/setup-iptv-smarters-pro</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
   <url><loc>https://www.solaratv.tv/iptv-google-tv-guide</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-
   <url><loc>https://www.solaratv.tv/how-to-install-iptv-on-firestick</loc><lastmod>2026-06-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.solaratv.tv/best-iptv-2026-review</loc><lastmod>2026-06-03</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://www.solaratv.tv/iptv-for-android-tv-guide</loc><lastmod>2026-06-09</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.solaratv.tv/best-iptv-guide-2026</loc><lastmod>2026-06-10</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
   <url><loc>https://www.solaratv.tv/tivimate-vs-iptv-smarters</loc><lastmod>2026-06-09</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.solaratv.tv/iptv-for-samsung-smart-tv</loc><lastmod>2026-06-10</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.solaratv.tv/how-to-choose-the-best-iptv-service</loc><lastmod>2026-10-01</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-
-  <!-- World Cup 2026 -->
-  <url><loc>https://www.solaratv.tv/watch-fifa-world-cup-2026-online</loc><lastmod>2026-06-12</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.solaratv.tv/world-cup-2026-streaming-scandal</loc><lastmod>2026-06-12</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-
-  <!-- Blog -->
-  <url><loc>https://www.solaratv.tv/blog</loc><lastmod>2026-06-03</lastmod><changefreq>daily</changefreq><priority>0.8</priority></url>
-
-  <!-- New SEO blog articles 2026 -->
-  <url><loc>https://www.solaratv.tv/iptv-vs-cable-tv-2026</loc><lastmod>2026-06-03</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://www.solaratv.tv/how-to-stream-premier-league-2026</loc><lastmod>2026-06-03</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://www.solaratv.tv/best-iptv-android-tv-2026</loc><lastmod>2026-06-03</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://www.solaratv.tv/iptv-buffering-fix</loc><lastmod>2026-06-03</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://www.solaratv.tv/iptv-reseller-business-2026</loc><lastmod>2026-06-03</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://www.solaratv.tv/best-iptv-service-provider-in-2026</loc><lastmod>2026-09-23</lastmod><changefreq>weekly</changefreq><priority>0.85</priority></url>
 
   <!-- Support pages -->
   <url><loc>https://www.solaratv.tv/support-faq</loc><lastmod>2026-12-20</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.solaratv.tv/contact-support</loc><lastmod>2026-11-26</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.solaratv.tv/about</loc><lastmod>2026-06-03</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://www.solaratv.tv/getting-started</loc><lastmod>2026-06-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.solaratv.tv/devices</loc><lastmod>2026-06-03</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.solaratv.tv/offers</loc><lastmod>2026-06-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-
-  <!-- Legal -->
-  <url><loc>https://www.solaratv.tv/terms</loc><lastmod>2026-06-03</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://www.solaratv.tv/privacy</loc><lastmod>2026-06-03</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://www.solaratv.tv/refund</loc><lastmod>2026-06-03</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
-
-  <!-- Auth -->
-  <url><loc>https://www.solaratv.tv/login</loc><lastmod>2026-06-03</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://www.solaratv.tv/register</loc><lastmod>2026-06-03</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
 
 </urlset>
